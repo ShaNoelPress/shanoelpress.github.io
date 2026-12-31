@@ -160,6 +160,8 @@ input:focus-visible,
   justify-content: space-between;
   gap: 0.35rem 1rem;
   margin: 0 0 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--line);
 }
 
 .series-heading h3 {
