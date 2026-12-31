@@ -304,6 +304,56 @@ def set_card(item: dict, books_by_id: dict, links: dict, depth: int) -> str:
     """
 
 
+SERIES_HEADINGS = {
+    "First Responders Word Search: Break Room Edition": "Break Room Word Search",
+}
+
+
+def series_heading(series: str | None) -> str:
+    if not series:
+        return "Coming Soon"
+    return SERIES_HEADINGS.get(series, series)
+
+
+def series_anchor(label: str) -> str:
+    slug = "".join(ch.lower() if ch.isalnum() else "-" for ch in label)
+    while "--" in slug:
+        slug = slug.replace("--", "-")
+    return slug.strip("-") or "series"
+
+
+def count_label(n: int) -> str:
+    return "1 book" if n == 1 else f"{n} books"
+
+
+def group_by_series(items: list[dict], series_key: str = "series") -> list[tuple[str | None, list[dict]]]:
+    groups: dict[str | None, list[dict]] = {}
+    order: list[str | None] = []
+    for item in items:
+        series = item.get(series_key) or None
+        if series not in groups:
+            groups[series] = []
+            order.append(series)
+        groups[series].append(item)
+    ranked = sorted(order, key=lambda key: (-len(groups[key]), order.index(key)))
+    return [(key, groups[key]) for key in ranked]
+
+
+def series_group_html(heading: str, cards_html: str, count: int, grid_class: str) -> str:
+    anchor = series_anchor(heading)
+    return f"""
+        <section class="series-group" aria-labelledby="series-{e(anchor)}">
+          <div class="series-heading">
+            <h3 id="series-{e(anchor)}">{e(heading)}</h3>
+            <p class="series-count">{e(count_label(count))}</p>
+          </div>
+          <div class="{grid_class}">
+            {cards_html}
+          </div>
+        </section>
+    """
+
+
 def soon_card(item: dict) -> str:
     subtitle = f'<p class="subtitle">{e(item["subtitle"])}</p>' if item.get("subtitle") else ""
     desc = f'<p>{e(item["description"])}</p>' if item.get("description") else ""
@@ -422,7 +472,62 @@ def build_brand(catalog: dict, links: dict, brand: dict) -> str:
     soon = [s for s in catalog["coming_soon"] if s["brand_slug"] == brand["slug"]]
     featured = brand["slug"] == "tarin-vale"
     grid_class = "book-grid book-grid-featured" if featured else "book-grid"
-    book_html = "".join(book_card(b, links, 1, featured=featured) for b in books)
+    live_groups = group_by_series(books)
+    soon_by_series: dict[str | None, list[dict]] = {}
+    for item in soon:
+        soon_by_series.setdefault(item.get("series") or None, []).append(item)
+
+    books_html_parts = []
+    used_soon_series: set[str | None] = set()
+    has_named_series = any(series for series, _ in live_groups)
+    if not has_named_series:
+        books_html_parts.append(
+            f'<div class="{grid_class}">'
+            + "".join(book_card(b, links, 1, featured=featured) for b in books)
+            + "</div>"
+        )
+    else:
+        for series, group_books in live_groups:
+            cards = "".join(book_card(b, links, 1, featured=featured) for b in group_books)
+            extra = soon_by_series.get(series) or []
+            if extra:
+                cards += "".join(soon_card(item) for item in extra)
+                used_soon_series.add(series)
+            heading = series_heading(series) if series else "Books"
+            books_html_parts.append(
+                series_group_html(heading, cards, len(group_books) + len(extra), grid_class)
+            )
+
+    remaining_soon = []
+    unknown_soon = []
+    for series, items in soon_by_series.items():
+        if series in used_soon_series:
+            continue
+        if series:
+            remaining_soon.append((series, items))
+        else:
+            unknown_soon.extend(items)
+    remaining_soon.sort(key=lambda pair: (-len(pair[1]), pair[0]))
+    soon_groups_html = []
+    for series, items in remaining_soon:
+        soon_groups_html.append(
+            series_group_html(
+                series_heading(series),
+                "".join(soon_card(item) for item in items),
+                len(items),
+                "soon-grid",
+            )
+        )
+    if unknown_soon:
+        soon_groups_html.append(
+            series_group_html(
+                "Coming Soon",
+                "".join(soon_card(item) for item in unknown_soon),
+                len(unknown_soon),
+                "soon-grid",
+            )
+        )
+    book_html = "".join(books_html_parts)
     sets_html = ""
     if sets:
         sets_html = f"""
@@ -436,14 +541,12 @@ def build_brand(catalog: dict, links: dict, brand: dict) -> str:
         </section>
         """
     soon_html = ""
-    if soon:
+    if soon_groups_html:
         soon_html = f"""
         <section class="section" aria-labelledby="soon-title">
           <div class="wrap">
             <h2 id="soon-title">Coming soon</h2>
-            <div class="soon-grid">
-              {''.join(soon_card(s) for s in soon)}
-            </div>
+            {''.join(soon_groups_html)}
           </div>
         </section>
         """
@@ -470,9 +573,7 @@ def build_brand(catalog: dict, links: dict, brand: dict) -> str:
       <section class="section" aria-labelledby="books-title">
         <div class="wrap">
           <h2 id="books-title">Books</h2>
-          <div class="{grid_class}">
-            {book_html}
-          </div>
+          {book_html}
         </div>
       </section>
       {sets_html}

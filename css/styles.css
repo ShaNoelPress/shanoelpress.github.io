@@ -145,6 +145,37 @@ input:focus-visible,
   margin: 0 0 1rem;
 }
 
+.series-group {
+  margin: 0 0 1.75rem;
+}
+
+.series-group:last-child {
+  margin-bottom: 0;
+}
+
+.series-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin: 0 0 0.85rem;
+}
+
+.series-heading h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.4vw, 1.4rem);
+  line-height: 1.25;
+  margin: 0;
+}
+
+.series-count {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
 .brand-grid,
 .book-grid,
 .set-grid,
