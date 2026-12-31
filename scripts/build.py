@@ -309,6 +309,10 @@ def soon_card(item: dict) -> str:
     desc = f'<p>{e(item["description"])}</p>' if item.get("description") else ""
     return f"""
       <article class="soon-card">
+        <div class="soon-placeholder" role="img" aria-label="Coming soon: {e(item["title"])}">
+          <span class="soon-placeholder-kicker">Coming soon</span>
+          <span class="soon-placeholder-title">{e(item["title"])}</span>
+        </div>
         <p class="meta">{e(item["launch_label"])}</p>
         <h3>{e(item["title"])}</h3>
         {subtitle}
@@ -553,9 +557,18 @@ def build_seo() -> None:
     )
     write(
         ROOT / "robots.txt",
-        "User-agent: *\nAllow: /\nSitemap: https://shanoelpress.com/sitemap.xml\n",
+        "User-agent: *\nAllow: /\nDisallow: /_review/\nSitemap: https://shanoelpress.com/sitemap.xml\n",
     )
-    write(ROOT / ".nojekyll", "")
+    write(
+        ROOT / "_config.yml",
+        "# GitHub Pages / Jekyll: keep review screenshots off the published site.\n"
+        "exclude:\n"
+        "  - _review\n"
+        "  - scripts\n",
+    )
+    nojekyll = ROOT / ".nojekyll"
+    if nojekyll.exists():
+        nojekyll.unlink()
 
 
 def main() -> None:

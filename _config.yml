@@ -1,0 +1,4 @@
+# GitHub Pages / Jekyll: keep review screenshots off the published site.
+exclude:
+  - _review
+  - scripts

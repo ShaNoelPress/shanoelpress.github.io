@@ -25,3 +25,5 @@ python3 scripts/build.py
 ## Review
 
 Do not enable GitHub Pages or the custom domain until the owner has reviewed this preview.
+
+`_review/` holds compressed full-page screenshots for pull-request review. Delete that folder before merge. `_config.yml` and `robots.txt` keep it off the published site.
