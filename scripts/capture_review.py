@@ -18,6 +18,13 @@ PAGES = [
     ("pippa-bramble", f"{BASE}/pippa-bramble/"),
     ("tarin-vale", f"{BASE}/tarin-vale/"),
     ("parker-ashridge", f"{BASE}/parker-ashridge/"),
+    ("shannan-ellis", f"{BASE}/shannan-ellis/"),
+    ("robert-ulm", f"{BASE}/robert-ulm/"),
+    ("word-searches", f"{BASE}/word-searches/"),
+    ("coloring-books", f"{BASE}/coloring-books/"),
+    ("childrens-books", f"{BASE}/childrens-books/"),
+    ("large-print", f"{BASE}/large-print/"),
+    ("mindfulness-personal-growth", f"{BASE}/mindfulness-personal-growth/"),
     ("privacy", f"{BASE}/privacy/"),
 ]
 VIEWPORTS = {
@@ -71,6 +78,9 @@ def main() -> None:
             page = context.new_page()
             for name, url in PAGES:
                 page.goto(url, wait_until="networkidle", timeout=60000)
+                if name == "home" and vp_name == "desktop":
+                    page.locator(".genre-menu summary").click()
+                    page.wait_for_timeout(200)
                 missing = page.evaluate(LOAD_IMAGES)
                 if missing:
                     raise SystemExit(f"{name} {vp_name} missing images: {missing}")

@@ -4,14 +4,18 @@
     "owner": "KB Moviebox LLC",
     "url": "https://shanoelpress.com",
     "contact_email": "hello@shanoelpress.com",
-    "blurb": "ShaNoelPress publishes books for young readers and adults, from playful children's choices and word searches to puzzles and practical nonfiction for adults. Explore the books of Jamie Tickle, Pippa Bramble, Tarin Vale, and Parker Ashridge, and sign up to hear about new releases from your favorite authors."
+    "blurb": "ShaNoelPress exists to put real, printed books into curious hands. We make books people choose to read, not ones they're told to read, from a child's first giggle over a silly choice to a puzzle break at the end of a long shift. Every book we publish is built to grow literacy, spark curiosity, and give readers of every age a reason to put down the screen and turn the page.",
+    "mission_heading": "Our mission",
+    "mission": "ShaNoelPress exists to put real, printed books into curious hands. We make books people choose to read, not ones they're told to read, from a child's first giggle over a silly choice to a puzzle break at the end of a long shift. Every book we publish is built to grow literacy, spark curiosity, and give readers of every age a reason to put down the screen and turn the page.",
+    "mission_draft": true,
+    "meet_authors": "Meet the authors and find a book worth turning the page for."
   },
   "affiliate_disclosure": "As an Amazon Associate I earn from qualifying purchases.",
   "brands": [
     {
       "name": "Jamie Tickle",
       "slug": "jamie-tickle",
-      "blurb": "Jamie Tickle creates playful, interactive This or That books for kids ages 5–7 and 8–10. Each book turns reading into a game of funny choices and surprising outcomes, giving kids and families something to laugh and talk about.",
+      "blurb": "Jamie Tickle is an advocate for helping kids fall in love with reading. He believes children read more when they want to, not when they have to. That's why his This or That books are short, playful, and full of choices: every page is a laugh, a decision, and a reason to keep reading. Families and teachers use them to build confidence and a lifelong love of books in kids ages 5–10.",
       "email": "jamie@shanoelpress.com",
       "social": {
         "tiktok": {
@@ -32,7 +36,18 @@
         "uid": "a7f3a22161",
         "script": "https://shanoelpress.kit.com/a7f3a22161/index.js"
       },
-      "audience": "kids"
+      "audience": "kids",
+      "blurb_draft": true,
+      "signup": {
+        "heading": "Get free Jamie Tickle printables",
+        "body": "Join Jamie Tickle's free newsletter and get a free printable right away, then more free This or That pages, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free This or That printable on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
     },
     {
       "name": "Pippa Bramble",
@@ -54,7 +69,17 @@
         "uid": "601374c89a",
         "script": "https://shanoelpress.kit.com/601374c89a/index.js"
       },
-      "audience": "kids"
+      "audience": "kids",
+      "signup": {
+        "heading": "Get free Pippa Bramble printables",
+        "body": "Join Pippa Bramble's free newsletter and get a free printable right away, then more free word search puzzles, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free word search printable on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
     },
     {
       "name": "Tarin Vale",
@@ -76,7 +101,17 @@
         "uid": "6f4aa3b6d1",
         "script": "https://shanoelpress.kit.com/6f4aa3b6d1/index.js"
       },
-      "audience": "adult"
+      "audience": "adult",
+      "signup": {
+        "heading": "Get free Anywhere Worker worksheets",
+        "body": "Join Tarin Vale's free newsletter and get a free printable right away, then more free worksheets, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free worksheet on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
     },
     {
       "name": "Parker Ashridge",
@@ -98,7 +133,39 @@
         "uid": "78e5080aec",
         "script": "https://shanoelpress.kit.com/78e5080aec/index.js"
       },
-      "audience": "adult"
+      "audience": "adult",
+      "signup": {
+        "heading": "Get free Parker Ashridge printables",
+        "body": "Join Parker Ashridge's free newsletter and get a free printable right away, then more free word search puzzles, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free word search printable on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
+    },
+    {
+      "name": "Shannan Ellis",
+      "slug": "shannan-ellis",
+      "blurb": "Shannan Ellis wrote The Missing Butter, an interactive family mystery story for ages 6–10.",
+      "blurb_draft": true,
+      "email": "hello@shanoelpress.com",
+      "social": {},
+      "audience": "kids",
+      "external_page": {
+        "label": "Butter's Mystery Adventures",
+        "url": "https://shanoelpress.github.io/Butters_Mystery_Adventures/"
+      }
+    },
+    {
+      "name": "Robert Ulm",
+      "slug": "robert-ulm",
+      "blurb": "The Courage of Ely is a story about bravery, belonging, and finding your strength. It is a middle grade adventure about courage and choice.",
+      "blurb_draft": true,
+      "email": "hello@shanoelpress.com",
+      "social": {},
+      "audience": "kids"
     }
   ],
   "live_books": [
@@ -591,6 +658,638 @@
       "asin": "B0HY3NJQJ7",
       "cover": "assets/covers/B0HY3NJQJ7.jpg",
       "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "shannan-ellis-the-missing-butter",
+      "brand": "Shannan Ellis",
+      "brand_slug": "shannan-ellis",
+      "display_title": "The Missing Butter | A Family Game Night Detective Adventure",
+      "display_subtitle": "Interactive Mystery Story for Kids Ages 6-10",
+      "description": "An interactive family mystery story for ages 6–10.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0H2B8RBBB",
+      "cover": "assets/covers/B0H2B8RBBB.jpg",
+      "series": "Butter's Mystery Adventures"
+    },
+    {
+      "id": "robert-ulm-the-courage-of-ely",
+      "brand": "Robert Ulm",
+      "brand_slug": "robert-ulm",
+      "display_title": "The Courage of Ely: A Story About Bravery, Belonging, and Finding Your Strength",
+      "display_subtitle": "A Middle Grade Adventure About Courage and Choice",
+      "description": "A middle grade adventure about courage and choice, and a story about bravery, belonging, and finding your strength.",
+      "formats": [
+        "Paperback",
+        "Hardcover",
+        "Kindle"
+      ],
+      "asin": "B0GMJ1YH5M",
+      "cover": "assets/covers/B0GMJ1YH5M.jpg",
+      "series": null
+    },
+    {
+      "id": "legacy-marine-corps-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Marine Corps Word Search",
+      "display_subtitle": "Word searches about USMC ranks, military terms, and the Marine Corps",
+      "description": "A word search book about Marine Corps ranks, terms, and traditions.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8HTBMQD",
+      "cover": "assets/covers/B0F8HTBMQD.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-air-force-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Air Force Word Search",
+      "display_subtitle": "Word searches about Air Force ranks, fighter jets, military bases, and terms",
+      "description": "A word search book about Air Force ranks, aircraft, bases, and terms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8J5QRHK",
+      "cover": "assets/covers/B0F8J5QRHK.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-navy-edition-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Navy Edition Word Search",
+      "display_subtitle": "Puzzles Inspired by Naval Life and Tradition",
+      "description": "A word search book inspired by naval life and tradition.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F749SF8R",
+      "cover": "assets/covers/B0F749SF8R.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-army-strong-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Army Strong Word Search",
+      "display_subtitle": "Themed Puzzles Honoring the U.S. Army’s Grit, Gear, and Glory",
+      "description": "A word search book with Army themes, gear, and service life.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6KRZGP6",
+      "cover": "assets/covers/B0F6KRZGP6.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-guess-the-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Movie Word Search",
+      "display_subtitle": "A Movie-Themed Word Search Adventure",
+      "description": "A movie-themed word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNTKZNWQ",
+      "cover": "assets/covers/B0DNTKZNWQ.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-animated-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Animated Movie Word Search",
+      "display_subtitle": "A Fun Animated Word Search Adventure",
+      "description": "An animated-movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNTPL71F",
+      "cover": "assets/covers/B0DNTPL71F.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-horror-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Horror Movie Word Search",
+      "display_subtitle": "Test Your Nerves and Knowledge with Spooky Word Find Puzzles",
+      "description": "A horror-movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNX4MM5N",
+      "cover": "assets/covers/B0DNX4MM5N.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-70s-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '70s Movie Word Search",
+      "display_subtitle": "Relive the Iconic Era of 1970s Cinema Through Puzzles",
+      "description": "A 1970s movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR5WP1FJ",
+      "cover": "assets/covers/B0DR5WP1FJ.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-80s-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '80s Movie Word Search",
+      "display_subtitle": "Relive the Iconic Films of the 1980s with Fun Word Puzzles",
+      "description": "A 1980s movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR2ZBRXL",
+      "cover": "assets/covers/B0DR2ZBRXL.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-90s-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '90s Movie Word Search",
+      "display_subtitle": "Rediscover Iconic '90s Films with Fun and Challenging Puzzles",
+      "description": "A 1990s movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR2ZV5C9",
+      "cover": "assets/covers/B0DR2ZV5C9.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-musical-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Musical Movie Word Search",
+      "display_subtitle": "Sing Along and Solve Puzzles Inspired by Iconic Movie Musicals",
+      "description": "A movie-musical word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNXX2HKB",
+      "cover": "assets/covers/B0DNXX2HKB.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-christmas-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Christmas Movie Word Search",
+      "display_subtitle": "Celebrate the Holidays with Fun and Festive Movie Puzzles",
+      "description": "A Christmas movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DP52SX7M",
+      "cover": "assets/covers/B0DP52SX7M.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-ultimate-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Ultimate Movie '70s '80s '90s Word Search",
+      "display_subtitle": "A Retro Word Search Adventure Through Three Iconic Decades",
+      "description": "A combined movie word search book covering the 1970s, 1980s, and 1990s.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6TZFHJN",
+      "cover": "assets/covers/B0F6TZFHJN.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-horror-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Horror Movie Word Search",
+      "display_subtitle": "Word searches about slasher films, haunted houses, and classic horror icons",
+      "description": "A horror-movie word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8HFX5X6",
+      "cover": "assets/covers/B0F8HFX5X6.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-bug-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Bug Word Search",
+      "display_subtitle": "A puzzle book crawling with buggy fun",
+      "description": "A bug-themed word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7FPYYZZ",
+      "cover": "assets/covers/B0F7FPYYZZ.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-reptile-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Reptile Word Search",
+      "display_subtitle": "Reptile Word Hunts You Can Take Anywhere",
+      "description": "A reptile-themed word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7FTBP37",
+      "cover": "assets/covers/B0F7FTBP37.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-superhero-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Superhero Word Search",
+      "display_subtitle": "A puzzle book for heroic word-hunters",
+      "description": "A superhero word search book with a guess-the-hero challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7LXXNQ9",
+      "cover": "assets/covers/B0F7LXXNQ9.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-guess-the-superhero-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Superhero Word Search",
+      "display_subtitle": "The Ultimate Word Search for Superhero Superfans",
+      "description": "A superhero word search book with a guess-the-hero challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7LJZQWM",
+      "cover": "assets/covers/B0F7LJZQWM.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-actor-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Actor Word Search",
+      "display_subtitle": "Test Your Knowledge of Hollywood’s Biggest Stars",
+      "description": "A Hollywood actor word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR639S13",
+      "cover": "assets/covers/B0DR639S13.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-80s-music-artist-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '80s Music Artist Word Search",
+      "display_subtitle": "80s Song Title Challenge",
+      "description": "An 1980s music word search book with a guess-the-artist challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FCFVZHBV",
+      "cover": "assets/covers/B0FCFVZHBV.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-sport-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Sport Word Search",
+      "display_subtitle": "A Guess the Sport Challenge about sports equipment, terms, and game play",
+      "description": "A sports word search book with a guess-the-sport challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FB9M681F",
+      "cover": "assets/covers/B0FB9M681F.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-50-us-states-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the 50 U.S. States Word Search",
+      "display_subtitle": "Test Your Knowledge of U.S. States with Fun Word Puzzles",
+      "description": "A U.S. states word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DP54Z6SS",
+      "cover": "assets/covers/B0DP54Z6SS.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-little-word-search-book-of-big-words",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "The Little Word Search Book of Big Words",
+      "display_subtitle": "Big Vocabulary. Bold Thinking.",
+      "description": "A word search book built around advanced vocabulary.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6781VMX",
+      "cover": "assets/covers/B0F6781VMX.jpg",
+      "series": "General Word Search"
+    },
+    {
+      "id": "legacy-ultimate-grab-and-go-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "The Ultimate Grab & Go Word Search",
+      "display_subtitle": "Word Search Adventures Perfect for Travel or Daily Brain Breaks",
+      "description": "A mixed-theme word search book for travel and daily puzzle breaks.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F54KXHM5",
+      "cover": "assets/covers/B0F54KXHM5.jpg",
+      "series": "General Word Search"
+    },
+    {
+      "id": "legacy-reptile-word-search-adventure",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Reptile Word Search Adventure",
+      "display_subtitle": "Snakes, Lizards, Turtles & More Scaly Fun for Every Puzzle Lover",
+      "description": "A reptile-themed word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6F5P14J",
+      "cover": "assets/covers/B0F6F5P14J.jpg",
+      "series": "Nature Word Search"
+    },
+    {
+      "id": "legacy-astronomy-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Astronomy Word Search",
+      "display_subtitle": "Word searches about planets, stars, galaxies, and more",
+      "description": "A word search book about planets, stars, galaxies, and astronomy terms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F91K499Z",
+      "cover": "assets/covers/B0F91K499Z.jpg",
+      "series": "Nature Word Search"
+    },
+    {
+      "id": "legacy-music-terms-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Music Terms Word Search",
+      "display_subtitle": "Word searches featuring musical instruments, sheet music terms, and music slang",
+      "description": "A word search book about musical instruments, notation, and music terms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FBRXSR6H",
+      "cover": "assets/covers/B0FBRXSR6H.jpg",
+      "series": "Music Word Search"
+    },
+    {
+      "id": "legacy-divine-discoveries-bible-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Divine Discoveries Bible Word Search",
+      "display_subtitle": "Faith-inspired word searches featuring Bible people, places, and events",
+      "description": "A Bible word search book about people, places, and events.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FD8R4Y8Y",
+      "cover": "assets/covers/B0FD8R4Y8Y.jpg",
+      "series": "Bible Word Search"
+    },
+    {
+      "id": "legacy-calm-words-and-colors",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Calm Words & Colors",
+      "display_subtitle": "A Mindful Word Search and Easy Coloring Book",
+      "description": "A mindful word search book with easy coloring pages.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F3V1ZP6M",
+      "cover": "assets/covers/B0F3V1ZP6M.jpg",
+      "series": "Mindfulness Word Search"
+    },
+    {
+      "id": "legacy-country-cottage-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Country Cottage Reverse Coloring",
+      "display_subtitle": "Reverse coloring featuring cozy cottages, garden flowers, and rustic countryside",
+      "description": "A reverse coloring book of cottage and countryside scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F92JCMMP",
+      "cover": "assets/covers/B0F92JCMMP.jpg",
+      "series": "Country Cottage Reverse Coloring"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-country-cottage-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Country Cottage Reverse Coloring",
+      "display_subtitle": "Reverse coloring featuring cozy cottages, garden paths, and wildflower meadows",
+      "description": "A reverse coloring book of cottage and garden scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FBRDT5NZ",
+      "cover": "assets/covers/B0FBRDT5NZ.jpg",
+      "series": "Country Cottage Reverse Coloring"
+    },
+    {
+      "id": "legacy-abstract-art-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Abstract Art Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring colorful shapes, fluid patterns, and modern designs",
+      "description": "A reverse coloring book of abstract shapes and patterns.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8NRM9R3",
+      "cover": "assets/covers/B0F8NRM9R3.jpg",
+      "series": "Abstract Reverse Coloring"
+    },
+    {
+      "id": "legacy-abstract-geometric-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Abstract Geometric Reverse Coloring Book",
+      "display_subtitle": "Abstract geometric designs in calming pastels",
+      "description": "A reverse coloring book of abstract geometric designs.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FCCL1P2G",
+      "cover": "assets/covers/B0FCCL1P2G.jpg",
+      "series": "Abstract Reverse Coloring"
+    },
+    {
+      "id": "legacy-winglight-fairy-whimsy-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Winglight Fairy Whimsy Reverse Coloring",
+      "display_subtitle": "Reverse coloring featuring forest fairies, magical wings, and enchanted gardens",
+      "description": "A reverse coloring book of fairy and fantasy scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8RBJ43X",
+      "cover": "assets/covers/B0F8RBJ43X.jpg",
+      "series": "Fantasy Reverse Coloring"
+    },
+    {
+      "id": "legacy-dragon-light-whimsy-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Dragon Light Whimsy Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring gentle dragons, fantasy landscapes, and mystical creatures",
+      "description": "A reverse coloring book of dragon and fantasy scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F91HRKWR",
+      "cover": "assets/covers/B0F91HRKWR.jpg",
+      "series": "Fantasy Reverse Coloring"
+    },
+    {
+      "id": "legacy-mandala-inspired-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Mandala Inspired Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring mandala patterns, abstract shapes, and calming designs",
+      "description": "A reverse coloring book of mandala-inspired patterns.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F9VQ7DZ3",
+      "cover": "assets/covers/B0F9VQ7DZ3.jpg",
+      "series": "Pattern Reverse Coloring"
+    },
+    {
+      "id": "legacy-impressionist-steampunk-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Impressionist Steampunk Reverse Coloring Book",
+      "display_subtitle": "An Ethereal Mechanical Escape",
+      "description": "A reverse coloring book of steampunk-inspired designs.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FD8R6WQ2",
+      "cover": "assets/covers/B0FD8R6WQ2.jpg",
+      "series": "Pattern Reverse Coloring"
+    },
+    {
+      "id": "legacy-wander-and-draw-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Wander & Draw",
+      "display_subtitle": "A Nature-Inspired Reverse Coloring Book for Calm and Creativity",
+      "description": "A reverse coloring book of watercolor nature scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F4NNRW3F",
+      "cover": "assets/covers/B0F4NNRW3F.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-pocket-garden-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Pocket Garden",
+      "display_subtitle": "A Floral Reverse Coloring Book for Creative Escapes",
+      "description": "A reverse coloring book of floral watercolor scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F4NK9KKT",
+      "cover": "assets/covers/B0F4NK9KKT.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-oceans-and-waters-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Oceans & Waters Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring ocean waves, underwater scenes, and peaceful shores",
+      "description": "A reverse coloring book of ocean and shore scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FBWWB3H6",
+      "cover": "assets/covers/B0FBWWB3H6.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-floral-whimsey-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Floral Whimsey Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring garden flowers and whimsical blooms",
+      "description": "A reverse coloring book of garden flowers and blooms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F9JRN9NW",
+      "cover": "assets/covers/B0F9JRN9NW.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-wander-and-wing-birds-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Wander & Wing Birds Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring songbirds, garden birds, and exotic birds",
+      "description": "A reverse coloring book of bird scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F919R4ZP",
+      "cover": "assets/covers/B0F919R4ZP.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-reverse-your-stress",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Reverse Your Stress",
+      "display_subtitle": "A Creative Reverse Coloring Book for Doodlers",
+      "description": "A reverse coloring book of colorful backgrounds for doodling.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F5NZ6XYG",
+      "cover": "assets/covers/B0F5NZ6XYG.jpg",
+      "series": "Pattern Reverse Coloring"
     }
   ],
   "coming_soon": [

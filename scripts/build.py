@@ -23,13 +23,22 @@ SITE_URL = "https://shanoelpress.com"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 COPYRIGHT = "© 2026 KB Moviebox LLC, ShaNoelPress."
 
+HOME_FONT = "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;700&display=swap"
+
 FONTS = {
-    "home": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;700&display=swap",
+    "home": HOME_FONT,
     "jamie-tickle": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap",
     "pippa-bramble": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap",
     "tarin-vale": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap",
     "parker-ashridge": "https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;700&display=swap",
-    "privacy": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;700&display=swap",
+    "shannan-ellis": HOME_FONT,
+    "robert-ulm": HOME_FONT,
+    "privacy": HOME_FONT,
+    "word-searches": HOME_FONT,
+    "coloring-books": HOME_FONT,
+    "childrens-books": HOME_FONT,
+    "large-print": HOME_FONT,
+    "mindfulness-personal-growth": HOME_FONT,
 }
 
 THEME = {
@@ -38,7 +47,14 @@ THEME = {
     "pippa-bramble": "theme-pippa",
     "tarin-vale": "theme-tarin",
     "parker-ashridge": "theme-parker",
+    "shannan-ellis": "theme-shannan",
+    "robert-ulm": "theme-robert",
     "privacy": "theme-privacy",
+    "word-searches": "",
+    "coloring-books": "",
+    "childrens-books": "",
+    "large-print": "",
+    "mindfulness-personal-growth": "",
 }
 
 SOCIAL_SVG = {
@@ -58,6 +74,8 @@ BRAND_COVER = {
     "pippa-bramble": "B0HNPXQ8PN",
     "tarin-vale": "B0GHN4RN4P",
     "parker-ashridge": "B0HTS8QHNM",
+    "shannan-ellis": "B0H2B8RBBB",
+    "robert-ulm": "B0GMJ1YH5M",
 }
 
 OG_COLORS = {
@@ -66,7 +84,14 @@ OG_COLORS = {
     "pippa-bramble": ((31, 95, 90), (238, 247, 244), (27, 58, 58)),
     "tarin-vale": ((28, 36, 48), (243, 240, 234), (44, 74, 110)),
     "parker-ashridge": ((42, 51, 36), (236, 231, 220), (61, 79, 47)),
+    "shannan-ellis": ((92, 58, 32), (255, 246, 230), (122, 62, 28)),
+    "robert-ulm": ((46, 62, 48), (244, 239, 228), (62, 84, 58)),
     "privacy": ((44, 36, 28), (246, 241, 232), (139, 58, 42)),
+    "word-searches": ((44, 36, 28), (246, 241, 232), (139, 58, 42)),
+    "coloring-books": ((44, 36, 28), (246, 241, 232), (139, 58, 42)),
+    "childrens-books": ((44, 36, 28), (246, 241, 232), (139, 58, 42)),
+    "large-print": ((44, 36, 28), (246, 241, 232), (139, 58, 42)),
+    "mindfulness-personal-growth": ((44, 36, 28), (246, 241, 232), (139, 58, 42)),
 }
 
 
@@ -169,20 +194,29 @@ def social_list(social: dict) -> str:
 
 
 def kit_block(brand: dict, where: str) -> str:
-    kit = brand["kit"]
+    kit = brand.get("kit")
+    if not kit:
+        return ""
+    signup = brand.get("signup") or {}
+    heading = signup.get("heading") or ("Stay in touch" if where == "top" else "Get new book notes")
+    body = signup.get("body") or ""
+    bullets = signup.get("bullets") or []
+    button = signup.get("button_label") or ""
     note = ""
-    if brand["audience"] == "kids":
+    if brand.get("audience") == "kids":
         note = (
             f'<p class="signup-note">Parents and grown-ups can sign up for {e(brand["name"])} news. '
             "Please do not enter a child’s email address.</p>"
         )
-    else:
-        note = f'<p class="signup-note">Sign up to hear about new books from {e(brand["name"])}.</p>'
-    heading = "Stay in touch" if where == "top" else "Get new book notes"
+    bullet_html = "".join(f"<li>{e(item)}</li>" for item in bullets)
+    button_html = f'<p class="signup-button-label">{e(button)}</p>' if button else ""
     return f"""
-    <section class="section" id="signup-{e(where)}" aria-labelledby="signup-{e(where)}-title">
-      <div class="signup-panel">
-        <h2 id="signup-{e(where)}-title">{heading}</h2>
+    <section class="section signup-section" id="signup-{e(where)}" aria-labelledby="signup-{e(where)}-title">
+      <div class="signup-panel signup-panel-featured">
+        <h2 id="signup-{e(where)}-title">{e(heading)}</h2>
+        <p class="signup-lede">{e(body)}</p>
+        <ul class="signup-bullets">{bullet_html}</ul>
+        {button_html}
         {note}
         <div class="kit-slot">
           <script async data-uid="{e(kit["uid"])}" src="{e(kit["script"])}"></script>
@@ -371,20 +405,58 @@ def soon_card(item: dict) -> str:
     """
 
 
-def header_home() -> str:
-    return """
+def genre_links(genres: list[dict], depth: int) -> str:
+    p = prefix_for(depth)
+    return "".join(
+        f'<li><a href="{p}{e(genre["slug"])}/">{e(genre["name"])}</a></li>'
+        for genre in genres
+    )
+
+
+def author_links(catalog: dict, depth: int) -> str:
+    p = prefix_for(depth)
+    return "".join(
+        f'<li><a href="{p}{e(brand["slug"])}/">{e(brand["name"])}</a></li>'
+        for brand in catalog["brands"]
+    )
+
+
+def site_nav(catalog: dict, genres: list[dict], depth: int) -> str:
+    p = prefix_for(depth)
+    home = "./" if depth == 0 else "../"
+    return f"""
+        <nav class="site-nav" aria-label="Site">
+          <a href="{home}">Home</a>
+          <details class="nav-drop">
+            <summary>Authors</summary>
+            <ul>{author_links(catalog, depth)}</ul>
+          </details>
+          <details class="nav-drop genre-menu">
+            <summary>Shop by type</summary>
+            <ul>{genre_links(genres, depth)}</ul>
+          </details>
+          <ul class="genre-list-mobile" aria-label="Shop by type">
+            {genre_links(genres, depth)}
+          </ul>
+        </nav>
+    """
+
+
+def header_home(catalog: dict, genres: list[dict]) -> str:
+    return f"""
     <header class="site-header">
       <div class="wrap header-row">
         <a class="brand-lockup" href="./">
           <strong>ShaNoelPress</strong>
           <span>Independent publisher</span>
         </a>
+        {site_nav(catalog, genres, 0)}
       </div>
     </header>
     """
 
 
-def header_brand(brand: dict) -> str:
+def header_brand(brand: dict, catalog: dict, genres: list[dict]) -> str:
     return f"""
     <header class="site-header">
       <div class="wrap header-row">
@@ -392,7 +464,21 @@ def header_brand(brand: dict) -> str:
           <strong>{e(brand["name"])}</strong>
           <span>A ShaNoelPress author</span>
         </div>
-        <a class="back-home" href="../">ShaNoelPress home</a>
+        {site_nav(catalog, genres, 1)}
+      </div>
+    </header>
+    """
+
+
+def header_genre(genre: dict, catalog: dict, genres: list[dict]) -> str:
+    return f"""
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand-lockup" href="../">
+          <strong>ShaNoelPress</strong>
+          <span>{e(genre["name"])}</span>
+        </a>
+        {site_nav(catalog, genres, 1)}
       </div>
     </header>
     """
@@ -412,7 +498,7 @@ def header_privacy() -> str:
     """
 
 
-def build_home(catalog: dict) -> str:
+def build_home(catalog: dict, genres: list[dict]) -> str:
     cards = []
     for brand in catalog["brands"]:
         asin = BRAND_COVER[brand["slug"]]
@@ -428,15 +514,33 @@ def build_home(catalog: dict) -> str:
             </a>
             """
         )
-    butters = catalog["butters"]
+    printable_links = []
+    for brand in catalog["brands"]:
+        if brand.get("kit"):
+            printable_links.append(
+                f'<li><a href="{e(brand["slug"])}/#signup-top">{e(brand["name"])}</a></li>'
+            )
+    genre_cards = "".join(
+        f'<li><a href="{e(genre["slug"])}/">{e(genre["name"])}</a></li>'
+        for genre in genres
+    )
+    publisher = catalog["publisher"]
     body = f"""
-    {header_home()}
+    {header_home(catalog, genres)}
     <main id="main">
       <section class="hero">
         <div class="wrap">
-          <h1>Books for young readers and grown-ups</h1>
-          <p class="lede">{e(catalog["publisher"]["blurb"])}</p>
-          <p class="contact-line">Contact: <a href="mailto:{e(catalog["publisher"]["contact_email"])}">{e(catalog["publisher"]["contact_email"])}</a></p>
+          <h1>{e(publisher["mission_heading"])}</h1>
+          <p class="lede">{e(publisher["mission"])}</p>
+          <p class="meet-authors">{e(publisher["meet_authors"])}</p>
+          <p class="contact-line">Contact: <a href="mailto:{e(publisher["contact_email"])}">{e(publisher["contact_email"])}</a></p>
+        </div>
+      </section>
+      <section class="printables-band" aria-labelledby="printables-title">
+        <div class="wrap">
+          <h2 id="printables-title">Free printables from every author</h2>
+          <p>Join an author's free newsletter and get a free printable. Choose an author to sign up.</p>
+          <ul class="printables-links">{''.join(printable_links)}</ul>
         </div>
       </section>
       <section class="section" aria-labelledby="authors-title">
@@ -447,9 +551,10 @@ def build_home(catalog: dict) -> str:
           </div>
         </div>
       </section>
-      <section class="butter-link">
+      <section class="section" aria-labelledby="shop-title">
         <div class="wrap">
-          <p><a href="{e(butters["url"])}">{e(butters["title"])}</a> by {e(butters["author"])}</p>
+          <h2 id="shop-title">Shop by type</h2>
+          <ul class="genre-home-list">{genre_cards}</ul>
         </div>
       </section>
     </main>
@@ -458,19 +563,19 @@ def build_home(catalog: dict) -> str:
         depth=0,
         page_key="home",
         title="ShaNoelPress | Independent publisher",
-        description="ShaNoelPress publishes books by Jamie Tickle, Pippa Bramble, Tarin Vale, and Parker Ashridge.",
+        description=publisher["mission"],
         canonical=f"{SITE_URL}/",
         og_image=f"{SITE_URL}/assets/og/home.jpg",
         body=body,
     )
 
 
-def build_brand(catalog: dict, links: dict, brand: dict) -> str:
+def build_brand(catalog: dict, links: dict, brand: dict, genres: list[dict]) -> str:
     books = [b for b in catalog["live_books"] if b["brand_slug"] == brand["slug"]]
     books_by_id = {b["id"]: b for b in catalog["live_books"]}
     sets = [s for s in catalog["sets"] if brand["slug"] in s["show_on"]]
     soon = [s for s in catalog["coming_soon"] if s["brand_slug"] == brand["slug"]]
-    featured = brand["slug"] == "tarin-vale"
+    featured = brand["slug"] in {"tarin-vale", "shannan-ellis", "robert-ulm"}
     grid_class = "book-grid book-grid-featured" if featured else "book-grid"
     live_groups = group_by_series(books)
     soon_by_series: dict[str | None, list[dict]] = {}
@@ -551,25 +656,36 @@ def build_brand(catalog: dict, links: dict, brand: dict) -> str:
         </section>
         """
     descriptions = {
-        "jamie-tickle": "Playful This or That books by Jamie Tickle for kids and families.",
+        "jamie-tickle": "This or That books by Jamie Tickle for kids and families.",
         "pippa-bramble": "Colorful word search books by Pippa Bramble for kids ages 5 to 7.",
         "tarin-vale": "The Anywhere Worker and productivity writing by Tarin Vale.",
         "parker-ashridge": "Word search gifts by Parker Ashridge for service members, veterans, and professionals.",
+        "shannan-ellis": "The Missing Butter, an interactive family mystery story by Shannan Ellis.",
+        "robert-ulm": "The Courage of Ely by Robert Ulm, a story about bravery, belonging, and finding your strength.",
     }
+    external = brand.get("external_page")
+    external_html = ""
+    if external:
+        external_html = (
+            f'<p class="external-page"><a href="{e(external["url"])}">{e(external["label"])}</a></p>'
+        )
+    signup_top = kit_block(brand, "top")
+    signup_bottom = kit_block(brand, "bottom")
+    signup_top_html = f'<div class="wrap">{signup_top}</div>' if signup_top else ""
+    signup_bottom_html = f'<div class="wrap">{signup_bottom}</div>' if signup_bottom else ""
     body = f"""
-    {header_brand(brand)}
+    {header_brand(brand, catalog, genres)}
     <main id="main">
       <section class="hero">
         <div class="wrap">
           <h1>{e(brand["name"])}</h1>
           <p class="lede">{e(brand["blurb"])}</p>
+          {external_html}
           {social_list(brand.get("social") or {})}
           <p class="contact-line">Contact: <a href="mailto:{e(brand["email"])}">{e(brand["email"])}</a></p>
         </div>
       </section>
-      <div class="wrap">
-        {kit_block(brand, "top")}
-      </div>
+      {signup_top_html}
       <section class="section" aria-labelledby="books-title">
         <div class="wrap">
           <h2 id="books-title">Books</h2>
@@ -578,9 +694,7 @@ def build_brand(catalog: dict, links: dict, brand: dict) -> str:
       </section>
       {sets_html}
       {soon_html}
-      <div class="wrap">
-        {kit_block(brand, "bottom")}
-      </div>
+      {signup_bottom_html}
     </main>
     """
     return layout(
@@ -594,7 +708,47 @@ def build_brand(catalog: dict, links: dict, brand: dict) -> str:
     )
 
 
-def build_privacy() -> str:
+def build_genre(catalog: dict, links: dict, genre: dict, genres: list[dict]) -> str:
+    books_by_id = {b["id"]: b for b in catalog["live_books"]}
+    soon_by_id = {s["id"]: s for s in catalog["coming_soon"]}
+    parts = []
+    for group in genre["groups"]:
+        cards = "".join(book_card(books_by_id[book_id], links, 1) for book_id in group["book_ids"])
+        cards += "".join(soon_card(soon_by_id[soon_id]) for soon_id in group["coming_soon_ids"])
+        count = len(group["book_ids"]) + len(group["coming_soon_ids"])
+        parts.append(series_group_html(group["heading"], cards, count, "book-grid"))
+    body = f"""
+    {header_genre(genre, catalog, genres)}
+    <main id="main">
+      <section class="hero">
+        <div class="wrap">
+          <h1>{e(genre["name"])}</h1>
+          <p class="lede">{e(genre["intro"])}</p>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="books-title">
+        <div class="wrap">
+          <h2 id="books-title">Books</h2>
+          {''.join(parts)}
+        </div>
+      </section>
+    </main>
+    """
+    cover = None
+    if genre["groups"] and genre["groups"][0]["book_ids"]:
+        cover = books_by_id[genre["groups"][0]["book_ids"][0]]["asin"]
+    return layout(
+        depth=1,
+        page_key=genre["slug"],
+        title=f"{genre['name']} | ShaNoelPress",
+        description=genre["intro"],
+        canonical=f"{SITE_URL}/{genre['slug']}/",
+        og_image=f"{SITE_URL}/assets/og/{genre['slug']}.jpg",
+        body=body,
+    )
+
+
+def build_privacy(catalog: dict, genres: list[dict]) -> str:
     body = """
     <header class="site-header">
       <div class="wrap header-row">
@@ -602,7 +756,7 @@ def build_privacy() -> str:
           <strong>ShaNoelPress</strong>
           <span>Privacy</span>
         </a>
-        <a class="back-home" href="../">Home</a>
+        {site_nav(catalog, genres, 1)}
       </div>
     </header>
     <main id="main" class="privacy-body wrap">
@@ -611,7 +765,7 @@ def build_privacy() -> str:
         <p class="lede">This page explains how ShaNoelPress handles email sign-ups and affiliate links.</p>
       </section>
       <h2>Email sign-up</h2>
-      <p>Each author page has its own Kit sign-up form. Jamie Tickle, Pippa Bramble, Tarin Vale, and Parker Ashridge each have a separate list, so readers who want news from more than one author sign up on each page.</p>
+      <p>Jamie Tickle, Pippa Bramble, Tarin Vale, and Parker Ashridge each have a Kit newsletter sign-up. Readers who want news from more than one author sign up on each page. A newsletter sign-up can include a free printable.</p>
       <p>Kit uses double opt-in. After you submit a form, check your email and confirm the subscription. You can unsubscribe at any time using the link in any message.</p>
       <p>The Jamie Tickle and Pippa Bramble forms are for parents and grown-ups. We do not collect email addresses from children under 13.</p>
       <h2>Affiliate links</h2>
@@ -637,15 +791,11 @@ def write(path: Path, text: str) -> None:
     path.write_text(text)
 
 
-def build_seo() -> None:
-    pages = [
-        "",
-        "jamie-tickle/",
-        "pippa-bramble/",
-        "tarin-vale/",
-        "parker-ashridge/",
-        "privacy/",
-    ]
+def build_seo(catalog: dict, genres: list[dict]) -> None:
+    pages = [""]
+    pages.extend(f"{brand['slug']}/" for brand in catalog["brands"])
+    pages.extend(f"{genre['slug']}/" for genre in genres)
+    pages.append("privacy/")
     urls = "\n".join(
         f"  <url><loc>{SITE_URL}/{page}</loc></url>" for page in pages
     )
@@ -675,20 +825,31 @@ def build_seo() -> None:
 def main() -> None:
     catalog = load_json(DATA / "catalog.json")
     links = load_json(DATA / "links.json")
+    genres = load_json(DATA / "genres.json")["genres"]
     asins = [b["asin"] for b in catalog["live_books"]]
     optimize_covers(asins)
     make_favicon()
     make_og("home", "ShaNoelPress", "Independent publisher", "B0FHWW48QP")
-    make_og("jamie-tickle", "Jamie Tickle", "This or That books for kids", BRAND_COVER["jamie-tickle"])
+    make_og("jamie-tickle", "Jamie Tickle", "Books for kids who love to read", BRAND_COVER["jamie-tickle"])
     make_og("pippa-bramble", "Pippa Bramble", "Word search books for kids", BRAND_COVER["pippa-bramble"])
     make_og("tarin-vale", "Tarin Vale", "The Anywhere Worker", BRAND_COVER["tarin-vale"])
     make_og("parker-ashridge", "Parker Ashridge", "Word search gifts", BRAND_COVER["parker-ashridge"])
+    make_og("shannan-ellis", "Shannan Ellis", "The Missing Butter", BRAND_COVER["shannan-ellis"])
+    make_og("robert-ulm", "Robert Ulm", "The Courage of Ely", BRAND_COVER["robert-ulm"])
     make_og("privacy", "ShaNoelPress", "Privacy", None)
-    write(ROOT / "index.html", build_home(catalog))
+    for genre in genres:
+        cover = None
+        if genre["groups"] and genre["groups"][0]["book_ids"]:
+            book = next(b for b in catalog["live_books"] if b["id"] == genre["groups"][0]["book_ids"][0])
+            cover = book["asin"]
+        make_og(genre["slug"], "ShaNoelPress", genre["name"], cover)
+    write(ROOT / "index.html", build_home(catalog, genres))
     for brand in catalog["brands"]:
-        write(ROOT / brand["slug"] / "index.html", build_brand(catalog, links, brand))
-    write(ROOT / "privacy" / "index.html", build_privacy())
-    build_seo()
+        write(ROOT / brand["slug"] / "index.html", build_brand(catalog, links, brand, genres))
+    for genre in genres:
+        write(ROOT / genre["slug"] / "index.html", build_genre(catalog, links, genre, genres))
+    write(ROOT / "privacy" / "index.html", build_privacy(catalog, genres))
+    build_seo(catalog, genres)
     print("Built site pages")
 
 
