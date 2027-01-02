@@ -127,7 +127,7 @@
     {
       "slug": "coloring-books",
       "name": "Coloring Books",
-      "intro": "Reverse coloring books. The pages are already colored, and readers add the lines.",
+      "intro": "Coloring books, including reverse coloring books and Calm Words & Colors.",
       "groups": [
         {
           "heading": "Country Cottage Reverse Coloring",
@@ -170,6 +170,13 @@
             "legacy-mandala-inspired-reverse-coloring",
             "legacy-impressionist-steampunk-reverse-coloring",
             "legacy-reverse-your-stress"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Mindful Word Search and Coloring",
+          "book_ids": [
+            "legacy-calm-words-and-colors"
           ],
           "coming_soon_ids": []
         }
@@ -249,12 +256,11 @@
     {
       "slug": "large-print",
       "name": "Large Print",
-      "intro": "Large print books, including verified large print puzzle books and Military Word Search: All Six Branches.",
+      "intro": "Large print books, including Calm Words & Colors and Military Word Search: All Six Branches.",
       "groups": [
         {
           "heading": "Large Print Word Search",
           "book_ids": [
-            "legacy-marine-corps-word-search",
             "legacy-calm-words-and-colors"
           ],
           "coming_soon_ids": [
