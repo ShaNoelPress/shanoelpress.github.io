@@ -1,0 +1,1455 @@
+{
+  "publisher": {
+    "name": "ShaNoelPress",
+    "owner": "KB Moviebox LLC",
+    "url": "https://shanoelpress.com",
+    "contact_email": "hello@shanoelpress.com",
+    "blurb": "ShaNoelPress exists to put real, printed books into curious hands. We make books people choose to read, not ones they're told to read, from a child's first giggle over a silly choice to a puzzle break at the end of a long shift. Every book we publish is built to grow literacy, spark curiosity, and give readers of every age a reason to put down the screen and turn the page.",
+    "mission_heading": "Our mission",
+    "mission": "ShaNoelPress exists to put real, printed books into curious hands. We make books people choose to read, not ones they're told to read, from a child's first giggle over a silly choice to a puzzle break at the end of a long shift. Every book we publish is built to grow literacy, spark curiosity, and give readers of every age a reason to put down the screen and turn the page.",
+    "mission_draft": true,
+    "meet_authors": "Meet the authors and find a book worth turning the page for."
+  },
+  "affiliate_disclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "brands": [
+    {
+      "name": "Jamie Tickle",
+      "slug": "jamie-tickle",
+      "blurb": "Jamie Tickle is an advocate for helping kids fall in love with reading. He believes children read more when they want to, not when they have to. That's why his This or That books are short, playful, and full of choices: every page is a laugh, a decision, and a reason to keep reading. Families and teachers use them to build confidence and a lifelong love of books in kids ages 5–10.",
+      "email": "jamie@shanoelpress.com",
+      "social": {
+        "tiktok": {
+          "handle": "@jamietickle",
+          "url": "https://www.tiktok.com/@jamietickle"
+        },
+        "instagram": {
+          "handle": "@jamietickleauthor",
+          "url": "https://www.instagram.com/jamietickleauthor/"
+        },
+        "pinterest": {
+          "handle": "@JamieTickleAuthor",
+          "url": "https://www.pinterest.com/JamieTickleAuthor/"
+        }
+      },
+      "kit": {
+        "form_id": "10412739",
+        "uid": "a7f3a22161",
+        "script": "https://shanoelpress.kit.com/a7f3a22161/index.js"
+      },
+      "audience": "kids",
+      "blurb_draft": true,
+      "signup": {
+        "heading": "Get free Jamie Tickle printables",
+        "body": "Join Jamie Tickle's free newsletter and get a free printable right away, then more free This or That pages, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free This or That printable on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
+    },
+    {
+      "name": "Pippa Bramble",
+      "slug": "pippa-bramble",
+      "blurb": "Pippa Bramble creates calm, colorful word search books for kids ages 5–7. Young explorers can discover ocean animals, go on a road trip, or travel through winter around the world while enjoying puzzles and fun facts.",
+      "email": "pippa@shanoelpress.com",
+      "social": {
+        "instagram": {
+          "handle": "@pippabramblebooks",
+          "url": "https://www.instagram.com/pippabramblebooks/"
+        },
+        "pinterest": {
+          "handle": "@pippabramble",
+          "url": "https://www.pinterest.com/pippabramble/"
+        }
+      },
+      "kit": {
+        "form_id": "10412793",
+        "uid": "601374c89a",
+        "script": "https://shanoelpress.kit.com/601374c89a/index.js"
+      },
+      "audience": "kids",
+      "signup": {
+        "heading": "Get free Pippa Bramble printables",
+        "body": "Join Pippa Bramble's free newsletter and get a free printable right away, then more free word search puzzles, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free word search printable on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
+    },
+    {
+      "name": "Tarin Vale",
+      "slug": "tarin-vale",
+      "blurb": "Tarin Vale is a productivity strategist and writer who helps people do meaningful work in real-world conditions. In The Anywhere Worker, practical exercises and straightforward guidance help remote professionals, digital nomads, and anyone working on the move build focus and structure wherever they work.",
+      "email": "tarin@shanoelpress.com",
+      "social": {
+        "instagram": {
+          "handle": "@tarinvaleauthor",
+          "url": "https://www.instagram.com/tarinvaleauthor/"
+        },
+        "pinterest": {
+          "handle": "@tarinvale",
+          "url": "https://www.pinterest.com/tarinvale/"
+        }
+      },
+      "kit": {
+        "form_id": "10412798",
+        "uid": "6f4aa3b6d1",
+        "script": "https://shanoelpress.kit.com/6f4aa3b6d1/index.js"
+      },
+      "audience": "adult",
+      "signup": {
+        "heading": "Get free Anywhere Worker worksheets",
+        "body": "Join Tarin Vale's free newsletter and get a free printable right away, then more free worksheets, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free worksheet on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
+    },
+    {
+      "name": "Parker Ashridge",
+      "slug": "parker-ashridge",
+      "blurb": "Parker Ashridge writes themed word search books for adults. The Military Word Search: Field Edition series offers pocket-sized 4 x 6 inch puzzle books for service members, veterans, and military families, and the First Responders Break Room Edition series is coming soon.",
+      "email": "parker@shanoelpress.com",
+      "social": {
+        "instagram": {
+          "handle": "@parkerashridgeauthor",
+          "url": "https://www.instagram.com/parkerashridgeauthor/"
+        },
+        "pinterest": {
+          "handle": "@ParkerAshridge",
+          "url": "https://www.pinterest.com/ParkerAshridge/"
+        }
+      },
+      "kit": {
+        "form_id": "10412800",
+        "uid": "78e5080aec",
+        "script": "https://shanoelpress.kit.com/78e5080aec/index.js"
+      },
+      "audience": "adult",
+      "signup": {
+        "heading": "Get free Parker Ashridge printables",
+        "body": "Join Parker Ashridge's free newsletter and get a free printable right away, then more free word search puzzles, sneak peeks and first word on new books. Unsubscribe anytime.",
+        "bullets": [
+          "A free word search printable on sign-up",
+          "Free activities in the newsletter",
+          "New-release news"
+        ],
+        "button_label": "Send my free printable"
+      }
+    },
+    {
+      "name": "Shannan Ellis",
+      "slug": "shannan-ellis",
+      "blurb": "Shannan Ellis wrote The Missing Butter, an interactive family mystery story for ages 6–10.",
+      "blurb_draft": true,
+      "email": "hello@shanoelpress.com",
+      "social": {},
+      "audience": "kids",
+      "external_page": {
+        "label": "Butter's Mystery Adventures",
+        "url": "https://shanoelpress.github.io/Butters_Mystery_Adventures/"
+      }
+    },
+    {
+      "name": "Robert Ulm",
+      "slug": "robert-ulm",
+      "blurb": "The Courage of Ely is a story about bravery, belonging, and finding your strength. It is a middle grade adventure about courage and choice.",
+      "blurb_draft": true,
+      "email": "hello@shanoelpress.com",
+      "social": {},
+      "audience": "kids"
+    }
+  ],
+  "live_books": [
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-animal-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Animal Decision Dilemmas",
+      "display_subtitle": null,
+      "description": "This laugh-out-loud game gives kids ages 8–10 more than 95 wild animal choices, with a silly twist after every decision.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FPDGDYWM",
+      "cover": "assets/covers/B0FPDGDYWM.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-back-to-school-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Back to School Decision Dilemmas",
+      "display_subtitle": null,
+      "description": "Kids ages 8–10 can choose from 95+ funny and imaginative back-to-school scenarios involving teachers, classrooms, lunch, homework, and recess. Every decision leads to a silly surprise or hilarious twist.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FJ6GT5JH",
+      "cover": "assets/covers/B0FJ6GT5JH.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-christmas-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Christmas Decision Dilemmas",
+      "display_subtitle": null,
+      "description": "Christmas gets sillier with 95+ funny holiday choices for kids ages 8–10, featuring Santa, elves, reindeer, snowmen, and gingerbread. Every decision leads to a silly surprise or hilarious twist.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FQCVCXBG",
+      "cover": "assets/covers/B0FQCVCXBG.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Decision Dilemmas",
+      "display_subtitle": null,
+      "description": "Kids ages 8–10 get more than 95 ridiculous choices to read, debate, and laugh about. Each dilemma includes a funny outcome for screen-free fun at home, on road trips, or on vacation.",
+      "formats": [
+        "Paperback",
+        "Hardcover",
+        "Kindle"
+      ],
+      "asin": "B0FHWZ3LQQ",
+      "cover": "assets/covers/B0FHWZ3LQQ.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-gross-out-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Gross Out Decision Dilemmas",
+      "display_subtitle": "This or That Decisions Game Book with Funny Outcomes for Kids Ages 8-10 | 95+ Gross, Silly, and Hilarious Dilemmas with Funny Endings for Family Laughs, Road Trips & Sleepover Fun",
+      "description": "Kids ages 8–10 face over 95 side-splitting, age-appropriate gross-out scenarios and discover the ridiculous outcome of each choice. A silly, screen-free game book for parties, car rides, family nights, and sleepovers.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FKNGZNRW",
+      "cover": "assets/covers/B0FKNGZNRW.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-halloween-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Halloween Decision Dilemmas",
+      "display_subtitle": "95+ Spooky-Fun “This or That” Choices with Wickedly Funny Outcomes – Perfect for Family Game Nights & Reading Practice (Ages 8–10)",
+      "description": "Halloween becomes a laugh-out-loud game for kids ages 8–10 with 95+ spooky and silly choices. Make a choice, turn the page, and discover the funny twist.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FJMR239L",
+      "cover": "assets/covers/B0FJMR239L.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-road-trip-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Road Trip Decision Dilemmas",
+      "display_subtitle": null,
+      "description": "Keep kids ages 8–10 entertained on long car rides with 95+ wacky road trip scenarios. After each This or That question, readers get a short, silly story based on their decision.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FJYLQG4K",
+      "cover": "assets/covers/B0FJYLQG4K.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-sports-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Sports Decision Dilemmas",
+      "display_subtitle": "Over 95 Wild Sports Dilemmas for Kids 8-10 — Family Fun Choose, Laugh, and Learn What Happens Next!",
+      "description": "Kids ages 8–10 face over 95 outrageous sports choices, from the basketball court and soccer field to the swimming pool. Every choice comes with a short explanation of what happens next.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FJG955KB",
+      "cover": "assets/covers/B0FJG955KB.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-hilarious-summer-vacation-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Hilarious Summer Vacation Decision Dilemmas",
+      "display_subtitle": null,
+      "description": "Over 95 outrageous and silly scenarios bring laughs to summer road trips, beach days, and time at home. Made for kids ages 8 to 10, this book invites giggles and goofy family debates.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FJ8ZW6CM",
+      "cover": "assets/covers/B0FJ8ZW6CM.jpg",
+      "series": "This or That Hilarious Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-christmas-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: An Itty Bitty Teeny Tiny Christmas Choice Adventure",
+      "display_subtitle": "100+ Silly Christmas Choices for Kids Ages 5–7",
+      "description": "Kids ages 5–7 make 100+ silly and surprising Christmas choices between two funny possibilities. Each choice reveals what happens after their decision.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0HMPJ2KKT",
+      "cover": "assets/covers/B0HMPJ2KKT.jpg",
+      "series": "This or That Itty Bitty Teeny Tiny Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-cruise-ship-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: An Itty Bitty Teeny Tiny Cruise Ship Choice Adventure",
+      "display_subtitle": "100 Silly Choices for Kids Ages 5–7",
+      "description": "Kids ages 5–7 enjoy 100 silly choices inspired by a cruise vacation, from the kids' club and shows to towel animals and exciting ports.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0HMXFYLD4",
+      "cover": "assets/covers/B0HMXFYLD4.jpg",
+      "series": "This or That Itty Bitty Teeny Tiny Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-halloween-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: An Itty Bitty Teeny Tiny Halloween Choice Adventure",
+      "display_subtitle": "100 Choices for Kids Ages 5–7",
+      "description": "Kids ages 5–7 can make 100 silly, surprising, and not-too-spooky Halloween choices. Every decision leads to a silly outcome and another Halloween choice.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0HNH9KMLT",
+      "cover": "assets/covers/B0HNH9KMLT.jpg",
+      "series": "This or That Itty Bitty Teeny Tiny Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-road-trip-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: An Itty Bitty Teeny Tiny Road Trip Adventure",
+      "display_subtitle": "100 Silly Choices for Kids Ages 5–7",
+      "description": "Little travelers ages 5–7 get 100 silly and imaginative road trip choices. Choose between two fun possibilities and discover what happens next.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0HLN3NW2S",
+      "cover": "assets/covers/B0HLN3NW2S.jpg",
+      "series": "This or That Itty Bitty Teeny Tiny Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-itty-bitty-teeny-tiny-christmas-decision-dilemmas",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That Itty Bitty Teeny Tiny Christmas Decision Dilemmas",
+      "display_subtitle": "100+ Hilarious Christmas Choices for Kids Ages 8–10",
+      "description": "Kids ages 8–10 get 100+ hilarious and imaginative Christmas choices. Choose between two funny possibilities, follow your path, and discover what happens next.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0HN2RD8JQ",
+      "cover": "assets/covers/B0HN2RD8JQ.jpg",
+      "series": "This or That Itty Bitty Teeny Tiny Decision Dilemmas"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That A Silly Choice Adventure",
+      "display_subtitle": "Ages 5-7, 95+ Hilarious Scenarios for Laugh-Out-Loud Fun, Family Time & Early Readers",
+      "description": "Over 95 age-appropriate and fun scenarios get kids ages 5–7 thinking, laughing, and reading. Play with friends, siblings, or grown-ups at family game nights, on road trips, or during quiet moments.",
+      "formats": [
+        "Paperback",
+        "Hardcover",
+        "Kindle"
+      ],
+      "asin": "B0FHWW48QP",
+      "cover": "assets/covers/B0FHWW48QP.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-choice-animal-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That A Silly Choice Animal Adventure",
+      "display_subtitle": null,
+      "description": "Kids ages 5–7 make funny choices in 95+ hilarious animal scenarios, from riding a giraffe to bouncing through the jungle with kangaroos. Each decision comes with a silly outcome.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FNX44CNL",
+      "cover": "assets/covers/B0FNX44CNL.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-choice-christmas-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That A Silly Choice Christmas Adventure",
+      "display_subtitle": null,
+      "description": "Kids ages 5–7 choose their favorite path through 98 hilarious Christmas dilemmas with 196 silly outcomes.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FQ3YFV6R",
+      "cover": "assets/covers/B0FQ3YFV6R.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-choice-gross-out-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That A Silly Choice Gross Out Adventure",
+      "display_subtitle": "Funny Gross-Out This or That With Silly Outcomes Book for Kids Ages 5-7 | 95+ Silly, Stinky, and Hilarious Choices with Laugh-Out-Loud Endings for Early Readers & Family Fun",
+      "description": "Early readers ages 5 to 7 enjoy 95+ gross, goofy, and age-appropriate dilemmas. Every silly decision leads to a short and funny outcome.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FKNGLD6J",
+      "cover": "assets/covers/B0FKNGLD6J.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-halloween-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: A Silly Halloween Choice Adventure",
+      "display_subtitle": "A Fun & Spooky This or That Choose Your Own Adventure Book for Kids Who Love Giggles, Goosebumps & Gigantic Pumpkins!",
+      "description": "Kids ages 5–7 get 95+ funny and imaginative Halloween choices, and every decision leads to a silly surprise or hilarious twist.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FHG5J65H",
+      "cover": "assets/covers/B0FHG5J65H.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-road-trip-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That A Silly Road Trip Choice Adventure",
+      "display_subtitle": null,
+      "description": "Kids ages 5–7 choose between two funny, imaginative possibilities on a road trip full of surprising adventures. This book has 95+ road trip choices, each with two silly outcomes to discover.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FHQLMRYS",
+      "cover": "assets/covers/B0FHQLMRYS.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-back-to-school-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: A Silly Back to School Choice Adventure",
+      "display_subtitle": "95+ Funny Back-to-School Dilemmas with Wacky Endings | A Hilarious Pick-Your-Path Book for Kids Ages 5-7",
+      "description": "Kids ages 5 to 7 turn ordinary back-to-school moments into wacky adventures with 95+ hilarious school-themed dilemmas.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FHWRT16P",
+      "cover": "assets/covers/B0FHWRT16P.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-sports-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: A Silly Sports Choice Adventure",
+      "display_subtitle": "Silly Pick This or That Sports Scenarios with Hilarious Outcomes — Fun for Family, Travel & Screen‑Free Play (Ages 5–7)",
+      "description": "Kids ages 5–7 choose between two wacky sports situations and discover a hilarious ending in this goofy, interactive game book for family fun and travel.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FGQVZ48V",
+      "cover": "assets/covers/B0FGQVZ48V.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-a-silly-summer-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: A Silly Summer Choice Adventure",
+      "display_subtitle": "Funny Choices and Surprising Outcomes for Kids Ages 5–7 | A Screen-Free Game Book for Travel, Family Fun, and Creative Thinking",
+      "description": "Kids ages 5–7 decide how the summer fun unfolds through 95+ original This or That questions. Each question is followed by a quirky, giggle-worthy result.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0FGWHK7FG",
+      "cover": "assets/covers/B0FGWHK7FG.jpg",
+      "series": "This or That Silly Choice Adventures"
+    },
+    {
+      "id": "jamie-tickle-this-or-that-itty-bitty-teeny-tiny-winter-choice-adventure",
+      "brand": "Jamie Tickle",
+      "brand_slug": "jamie-tickle",
+      "display_title": "This or That: Itty Bitty Teeny Tiny Winter Choice Adventure",
+      "display_subtitle": "102 Fun and Silly Choices for Kids Ages 5–7",
+      "description": "Kids ages 5–7 make 102 fun and silly winter choices, from snowy adventures and cozy indoor fun to playful winter animals and sunny destinations around the world.",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "asin": "B0HQBGX7S2",
+      "cover": "assets/covers/B0HQBGX7S2.jpg",
+      "series": "This or That Itty Bitty Teeny Tiny Choice Adventures"
+    },
+    {
+      "id": "pippa-bramble-itty-bitty-teeny-tiny-word-search-ocean-animals-adventure",
+      "brand": "Pippa Bramble",
+      "brand_slug": "pippa-bramble",
+      "display_title": "Itty Bitty Teeny Tiny Word Search: Ocean Animals Adventure",
+      "display_subtitle": "50+ Word Searches and Fun Ocean Facts for Ages 5–7",
+      "description": "Children ages 5–7 can explore 50+ fun word search puzzles and ocean animal facts, from playful dolphins and gentle sea turtles to colorful fish and deep-sea creatures.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HNPXQ8PN",
+      "cover": "assets/covers/B0HNPXQ8PN.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "pippa-bramble-itty-bitty-teeny-tiny-word-search-road-trip-adventure",
+      "brand": "Pippa Bramble",
+      "brand_slug": "pippa-bramble",
+      "display_title": "Itty Bitty Teeny Tiny Word Search: Road Trip Adventure",
+      "display_subtitle": "50+ Fun Word Search Puzzles and Travel Facts for Kids Ages 5–7",
+      "description": "Kids ages 5–7 can discover 50+ word search puzzles and fun facts inspired by road trips, transportation, roadside sights, and destinations.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HP9BQ6PB",
+      "cover": "assets/covers/B0HP9BQ6PB.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "pippa-bramble-itty-bitty-teeny-tiny-word-search-winter-adventure",
+      "brand": "Pippa Bramble",
+      "brand_slug": "pippa-bramble",
+      "display_title": "Itty Bitty Teeny Tiny Word Search: Winter Adventure",
+      "display_subtitle": "Over 50 Fun and Easy Word Search Puzzles for Kids Ages 5–7 with Fascinating Winter Facts, Snowy Adventures, and Animals Around the World",
+      "description": "Kids can explore winter around the world with 51 fun and easy word search puzzles and 51 fascinating winter facts, from snowy mountains and playful penguins to cozy blankets and sunny beaches.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HPZTMFGQ",
+      "cover": "assets/covers/B0HPZTMFGQ.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "tarin-vale-the-anywhere-worker",
+      "brand": "Tarin Vale",
+      "brand_slug": "tarin-vale",
+      "display_title": "The Anywhere Worker",
+      "display_subtitle": "How to Train Yourself to be Productive in Any Environment",
+      "description": "Work from anywhere without losing focus with practical guidance for training your mind, routines, and tools. Tarin Vale helps digital nomads, remote employees, freelancers, and road warriors turn chaotic environments into productive workspaces.",
+      "formats": [
+        "Paperback",
+        "Hardcover",
+        "Kindle"
+      ],
+      "asin": "B0GHN4RN4P",
+      "cover": "assets/covers/B0GHN4RN4P.jpg",
+      "series": null
+    },
+    {
+      "id": "parker-ashridge-marine-word-search-field-edition",
+      "brand": "Parker Ashridge",
+      "brand_slug": "parker-ashridge",
+      "display_title": "Marine Word Search Field Edition",
+      "display_subtitle": "55 Pocket-Sized 4 x 6 inch Puzzles Inspired by Marine History, Traditions, Culture, and Pride",
+      "description": "Celebrate Marine history, traditions, brotherhood, and spirit with 55 word search puzzles in this pocket-sized 4 x 6 inch Field Edition. From boot camp to legendary battles and everyday Marine life, each puzzle reconnects readers with the Corps.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HTS8QHNM",
+      "cover": "assets/covers/B0HTS8QHNM.jpg",
+      "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "parker-ashridge-navy-word-search-field-edition",
+      "brand": "Parker Ashridge",
+      "brand_slug": "parker-ashridge",
+      "display_title": "Navy Word Search Field Edition",
+      "display_subtitle": "55 Pocket-Sized 4 x 6 inch Puzzles Inspired by Navy History, Traditions, Culture, and Pride",
+      "description": "Celebrate the history, traditions, and camaraderie of Navy life with 55 word search puzzles in this pocket-sized 4 x 6 inch Field Edition. Puzzles range from boot camp and sea legs to famous ships, nautical slang, and everyday life underway.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HXGDLT9Q",
+      "cover": "assets/covers/B0HXGDLT9Q.jpg",
+      "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "parker-ashridge-air-force-word-search-field-edition",
+      "brand": "Parker Ashridge",
+      "brand_slug": "parker-ashridge",
+      "display_title": "Air Force Word Search Field Edition",
+      "display_subtitle": "Themed Puzzles for Service Members, Veterans & Military Families",
+      "description": "Take a screen-free break with 55 Air Force-themed word search puzzles in this pocket-sized 4 x 6 inch Field Edition. Celebrate Air Force heritage, aircraft, bases, and camaraderie, with full solutions in the back.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HXKSBS3V",
+      "cover": "assets/covers/B0HXKSBS3V.jpg",
+      "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "parker-ashridge-army-word-search-field-edition",
+      "brand": "Parker Ashridge",
+      "brand_slug": "parker-ashridge",
+      "display_title": "Army Word Search Field Edition",
+      "display_subtitle": "Themed Puzzles for Service Members, Veterans & Military Families",
+      "description": "Take a screen-free break with 55 Army-themed word search puzzles in this pocket-sized 4 x 6 inch Field Edition. Celebrate Army history, gear, bases, and camaraderie, with full solutions in the back.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HY3WHGF4",
+      "cover": "assets/covers/B0HY3WHGF4.jpg",
+      "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "parker-ashridge-coast-guard-word-search-field-edition",
+      "brand": "Parker Ashridge",
+      "brand_slug": "parker-ashridge",
+      "display_title": "Coast Guard Word Search Field Edition",
+      "display_subtitle": "Themed Puzzles for Service Members, Veterans & Military Families",
+      "description": "Take a screen-free break with 55 Coast Guard-themed word search puzzles in this pocket-sized 4 x 6 inch Field Edition. Celebrate Coast Guard heritage, rescues, cutters, and camaraderie, with full solutions in the back.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0HY3NJQJ7",
+      "cover": "assets/covers/B0HY3NJQJ7.jpg",
+      "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "shannan-ellis-the-missing-butter",
+      "brand": "Shannan Ellis",
+      "brand_slug": "shannan-ellis",
+      "display_title": "The Missing Butter | A Family Game Night Detective Adventure",
+      "display_subtitle": "Interactive Mystery Story for Kids Ages 6-10",
+      "description": "An interactive family mystery story for ages 6–10.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0H2B8RBBB",
+      "cover": "assets/covers/B0H2B8RBBB.jpg",
+      "series": "Butter's Mystery Adventures"
+    },
+    {
+      "id": "robert-ulm-the-courage-of-ely",
+      "brand": "Robert Ulm",
+      "brand_slug": "robert-ulm",
+      "display_title": "The Courage of Ely: A Story About Bravery, Belonging, and Finding Your Strength",
+      "display_subtitle": "A Middle Grade Adventure About Courage and Choice",
+      "description": "A middle grade adventure about courage and choice, and a story about bravery, belonging, and finding your strength.",
+      "formats": [
+        "Paperback",
+        "Hardcover",
+        "Kindle"
+      ],
+      "asin": "B0GMJ1YH5M",
+      "cover": "assets/covers/B0GMJ1YH5M.jpg",
+      "series": null
+    },
+    {
+      "id": "legacy-marine-corps-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Marine Corps Word Search",
+      "display_subtitle": "Word searches about USMC ranks, military terms, and the Marine Corps",
+      "description": "A word search book about Marine Corps ranks, terms, and traditions.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8HTBMQD",
+      "cover": "assets/covers/B0F8HTBMQD.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-air-force-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Air Force Word Search",
+      "display_subtitle": "Word searches about Air Force ranks, fighter jets, military bases, and terms",
+      "description": "A word search book about Air Force ranks, aircraft, bases, and terms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8J5QRHK",
+      "cover": "assets/covers/B0F8J5QRHK.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-navy-edition-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Navy Edition Word Search",
+      "display_subtitle": "Puzzles Inspired by Naval Life and Tradition",
+      "description": "A word search book inspired by naval life and tradition.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F749SF8R",
+      "cover": "assets/covers/B0F749SF8R.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-army-strong-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Army Strong Word Search",
+      "display_subtitle": "Themed Puzzles Honoring the U.S. Army’s Grit, Gear, and Glory",
+      "description": "A word search book with Army themes, gear, and service life.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6KRZGP6",
+      "cover": "assets/covers/B0F6KRZGP6.jpg",
+      "series": "Military Word Search"
+    },
+    {
+      "id": "legacy-guess-the-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Movie Word Search",
+      "display_subtitle": "A Movie-Themed Word Search Adventure",
+      "description": "A movie-themed word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNTKZNWQ",
+      "cover": "assets/covers/B0DNTKZNWQ.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-animated-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Animated Movie Word Search",
+      "display_subtitle": "A Fun Animated Word Search Adventure",
+      "description": "An animated-movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNTPL71F",
+      "cover": "assets/covers/B0DNTPL71F.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-horror-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Horror Movie Word Search",
+      "display_subtitle": "Test Your Nerves and Knowledge with Spooky Word Find Puzzles",
+      "description": "A horror-movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNX4MM5N",
+      "cover": "assets/covers/B0DNX4MM5N.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-70s-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '70s Movie Word Search",
+      "display_subtitle": "Relive the Iconic Era of 1970s Cinema Through Puzzles",
+      "description": "A 1970s movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR5WP1FJ",
+      "cover": "assets/covers/B0DR5WP1FJ.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-80s-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '80s Movie Word Search",
+      "display_subtitle": "Relive the Iconic Films of the 1980s with Fun Word Puzzles",
+      "description": "A 1980s movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR2ZBRXL",
+      "cover": "assets/covers/B0DR2ZBRXL.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-90s-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '90s Movie Word Search",
+      "display_subtitle": "Rediscover Iconic '90s Films with Fun and Challenging Puzzles",
+      "description": "A 1990s movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR2ZV5C9",
+      "cover": "assets/covers/B0DR2ZV5C9.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-musical-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Musical Movie Word Search",
+      "display_subtitle": "Sing Along and Solve Puzzles Inspired by Iconic Movie Musicals",
+      "description": "A movie-musical word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DNXX2HKB",
+      "cover": "assets/covers/B0DNXX2HKB.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-guess-the-christmas-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Christmas Movie Word Search",
+      "display_subtitle": "Celebrate the Holidays with Fun and Festive Movie Puzzles",
+      "description": "A Christmas movie word search book with a guess-the-movie challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DP52SX7M",
+      "cover": "assets/covers/B0DP52SX7M.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-ultimate-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Ultimate Movie '70s '80s '90s Word Search",
+      "display_subtitle": "A Retro Word Search Adventure Through Three Iconic Decades",
+      "description": "A combined movie word search book covering the 1970s, 1980s, and 1990s.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6TZFHJN",
+      "cover": "assets/covers/B0F6TZFHJN.jpg",
+      "series": "Movie Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-horror-movie-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Horror Movie Word Search",
+      "display_subtitle": "Word searches about slasher films, haunted houses, and classic horror icons",
+      "description": "A horror-movie word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8HFX5X6",
+      "cover": "assets/covers/B0F8HFX5X6.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-bug-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Bug Word Search",
+      "display_subtitle": "A puzzle book crawling with buggy fun",
+      "description": "A bug-themed word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7FPYYZZ",
+      "cover": "assets/covers/B0F7FPYYZZ.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-reptile-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Reptile Word Search",
+      "display_subtitle": "Reptile Word Hunts You Can Take Anywhere",
+      "description": "A reptile-themed word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7FTBP37",
+      "cover": "assets/covers/B0F7FTBP37.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-superhero-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Superhero Word Search",
+      "display_subtitle": "A puzzle book for heroic word-hunters",
+      "description": "A superhero word search book with a guess-the-hero challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7LXXNQ9",
+      "cover": "assets/covers/B0F7LXXNQ9.jpg",
+      "series": "Itty Bitty Teeny Tiny Word Search"
+    },
+    {
+      "id": "legacy-guess-the-superhero-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Superhero Word Search",
+      "display_subtitle": "The Ultimate Word Search for Superhero Superfans",
+      "description": "A superhero word search book with a guess-the-hero challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F7LJZQWM",
+      "cover": "assets/covers/B0F7LJZQWM.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-actor-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Actor Word Search",
+      "display_subtitle": "Test Your Knowledge of Hollywood’s Biggest Stars",
+      "description": "A Hollywood actor word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DR639S13",
+      "cover": "assets/covers/B0DR639S13.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-80s-music-artist-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the '80s Music Artist Word Search",
+      "display_subtitle": "80s Song Title Challenge",
+      "description": "An 1980s music word search book with a guess-the-artist challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FCFVZHBV",
+      "cover": "assets/covers/B0FCFVZHBV.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-sport-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the Sport Word Search",
+      "display_subtitle": "A Guess the Sport Challenge about sports equipment, terms, and game play",
+      "description": "A sports word search book with a guess-the-sport challenge.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FB9M681F",
+      "cover": "assets/covers/B0FB9M681F.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-guess-the-50-us-states-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Guess the 50 U.S. States Word Search",
+      "display_subtitle": "Test Your Knowledge of U.S. States with Fun Word Puzzles",
+      "description": "A U.S. states word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0DP54Z6SS",
+      "cover": "assets/covers/B0DP54Z6SS.jpg",
+      "series": "Guess the Word Search"
+    },
+    {
+      "id": "legacy-little-word-search-book-of-big-words",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "The Little Word Search Book of Big Words",
+      "display_subtitle": "Big Vocabulary. Bold Thinking.",
+      "description": "A word search book built around advanced vocabulary.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6781VMX",
+      "cover": "assets/covers/B0F6781VMX.jpg",
+      "series": "General Word Search"
+    },
+    {
+      "id": "legacy-ultimate-grab-and-go-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "The Ultimate Grab & Go Word Search",
+      "display_subtitle": "Word Search Adventures Perfect for Travel or Daily Brain Breaks",
+      "description": "A mixed-theme word search book for travel and daily puzzle breaks.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F54KXHM5",
+      "cover": "assets/covers/B0F54KXHM5.jpg",
+      "series": "General Word Search"
+    },
+    {
+      "id": "legacy-reptile-word-search-adventure",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Reptile Word Search Adventure",
+      "display_subtitle": "Snakes, Lizards, Turtles & More Scaly Fun for Every Puzzle Lover",
+      "description": "A reptile-themed word search book.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F6F5P14J",
+      "cover": "assets/covers/B0F6F5P14J.jpg",
+      "series": "Nature Word Search"
+    },
+    {
+      "id": "legacy-astronomy-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Astronomy Word Search",
+      "display_subtitle": "Word searches about planets, stars, galaxies, and more",
+      "description": "A word search book about planets, stars, galaxies, and astronomy terms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F91K499Z",
+      "cover": "assets/covers/B0F91K499Z.jpg",
+      "series": "Nature Word Search"
+    },
+    {
+      "id": "legacy-music-terms-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Music Terms Word Search",
+      "display_subtitle": "Word searches featuring musical instruments, sheet music terms, and music slang",
+      "description": "A word search book about musical instruments, notation, and music terms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FBRXSR6H",
+      "cover": "assets/covers/B0FBRXSR6H.jpg",
+      "series": "Music Word Search"
+    },
+    {
+      "id": "legacy-divine-discoveries-bible-word-search",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Divine Discoveries Bible Word Search",
+      "display_subtitle": "Faith-inspired word searches featuring Bible people, places, and events",
+      "description": "A Bible word search book about people, places, and events.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FD8R4Y8Y",
+      "cover": "assets/covers/B0FD8R4Y8Y.jpg",
+      "series": "Bible Word Search"
+    },
+    {
+      "id": "legacy-calm-words-and-colors",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Calm Words & Colors",
+      "display_subtitle": "A Mindful Word Search and Easy Coloring Book",
+      "description": "A mindful word search book with easy coloring pages.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F3V1ZP6M",
+      "cover": "assets/covers/B0F3V1ZP6M.jpg",
+      "series": "Mindfulness Word Search"
+    },
+    {
+      "id": "legacy-country-cottage-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Country Cottage Reverse Coloring",
+      "display_subtitle": "Reverse coloring featuring cozy cottages, garden flowers, and rustic countryside",
+      "description": "A reverse coloring book of cottage and countryside scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F92JCMMP",
+      "cover": "assets/covers/B0F92JCMMP.jpg",
+      "series": "Country Cottage Reverse Coloring"
+    },
+    {
+      "id": "legacy-itty-bitty-teeny-tiny-country-cottage-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Itty Bitty Teeny Tiny Country Cottage Reverse Coloring",
+      "display_subtitle": "Reverse coloring featuring cozy cottages, garden paths, and wildflower meadows",
+      "description": "A reverse coloring book of cottage and garden scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FBRDT5NZ",
+      "cover": "assets/covers/B0FBRDT5NZ.jpg",
+      "series": "Country Cottage Reverse Coloring"
+    },
+    {
+      "id": "legacy-abstract-art-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Abstract Art Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring colorful shapes, fluid patterns, and modern designs",
+      "description": "A reverse coloring book of abstract shapes and patterns.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8NRM9R3",
+      "cover": "assets/covers/B0F8NRM9R3.jpg",
+      "series": "Abstract Reverse Coloring"
+    },
+    {
+      "id": "legacy-abstract-geometric-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Abstract Geometric Reverse Coloring Book",
+      "display_subtitle": "Abstract geometric designs in calming pastels",
+      "description": "A reverse coloring book of abstract geometric designs.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FCCL1P2G",
+      "cover": "assets/covers/B0FCCL1P2G.jpg",
+      "series": "Abstract Reverse Coloring"
+    },
+    {
+      "id": "legacy-winglight-fairy-whimsy-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Winglight Fairy Whimsy Reverse Coloring",
+      "display_subtitle": "Reverse coloring featuring forest fairies, magical wings, and enchanted gardens",
+      "description": "A reverse coloring book of fairy and fantasy scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F8RBJ43X",
+      "cover": "assets/covers/B0F8RBJ43X.jpg",
+      "series": "Fantasy Reverse Coloring"
+    },
+    {
+      "id": "legacy-dragon-light-whimsy-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Dragon Light Whimsy Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring gentle dragons, fantasy landscapes, and mystical creatures",
+      "description": "A reverse coloring book of dragon and fantasy scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F91HRKWR",
+      "cover": "assets/covers/B0F91HRKWR.jpg",
+      "series": "Fantasy Reverse Coloring"
+    },
+    {
+      "id": "legacy-mandala-inspired-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Mandala Inspired Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring mandala patterns, abstract shapes, and calming designs",
+      "description": "A reverse coloring book of mandala-inspired patterns.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F9VQ7DZ3",
+      "cover": "assets/covers/B0F9VQ7DZ3.jpg",
+      "series": "Pattern Reverse Coloring"
+    },
+    {
+      "id": "legacy-impressionist-steampunk-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Impressionist Steampunk Reverse Coloring Book",
+      "display_subtitle": "An Ethereal Mechanical Escape",
+      "description": "A reverse coloring book of steampunk-inspired designs.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FD8R6WQ2",
+      "cover": "assets/covers/B0FD8R6WQ2.jpg",
+      "series": "Pattern Reverse Coloring"
+    },
+    {
+      "id": "legacy-wander-and-draw-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Wander & Draw",
+      "display_subtitle": "A Nature-Inspired Reverse Coloring Book for Calm and Creativity",
+      "description": "A reverse coloring book of watercolor nature scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F4NNRW3F",
+      "cover": "assets/covers/B0F4NNRW3F.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-pocket-garden-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Pocket Garden",
+      "display_subtitle": "A Floral Reverse Coloring Book for Creative Escapes",
+      "description": "A reverse coloring book of floral watercolor scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F4NK9KKT",
+      "cover": "assets/covers/B0F4NK9KKT.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-oceans-and-waters-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Oceans & Waters Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring ocean waves, underwater scenes, and peaceful shores",
+      "description": "A reverse coloring book of ocean and shore scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0FBWWB3H6",
+      "cover": "assets/covers/B0FBWWB3H6.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-floral-whimsey-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Floral Whimsey Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring garden flowers and whimsical blooms",
+      "description": "A reverse coloring book of garden flowers and blooms.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F9JRN9NW",
+      "cover": "assets/covers/B0F9JRN9NW.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-wander-and-wing-birds-reverse-coloring",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Wander & Wing Birds Reverse Coloring Book",
+      "display_subtitle": "Reverse coloring featuring songbirds, garden birds, and exotic birds",
+      "description": "A reverse coloring book of bird scenes.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F919R4ZP",
+      "cover": "assets/covers/B0F919R4ZP.jpg",
+      "series": "Nature Reverse Coloring"
+    },
+    {
+      "id": "legacy-reverse-your-stress",
+      "brand": "ShaNoelPress",
+      "brand_slug": "legacy",
+      "display_title": "Reverse Your Stress",
+      "display_subtitle": "A Creative Reverse Coloring Book for Doodlers",
+      "description": "A reverse coloring book of colorful backgrounds for doodling.",
+      "formats": [
+        "Paperback"
+      ],
+      "asin": "B0F5NZ6XYG",
+      "cover": "assets/covers/B0F5NZ6XYG.jpg",
+      "series": "Pattern Reverse Coloring"
+    }
+  ],
+  "coming_soon": [
+    {
+      "id": "parker-ashridge-space-force-word-search-field-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Space Force Word Search Field Edition",
+      "subtitle": "Themed Puzzles for Service Members, Veterans & Military Families",
+      "launch_label": "Coming soon — week of January 4, 2027",
+      "series": "Military Word Search: Field Edition"
+    },
+    {
+      "id": "parker-ashridge-military-word-search-all-six-branches",
+      "brand_slug": "parker-ashridge",
+      "title": "Military Word Search: All Six Branches",
+      "subtitle": "108 Large Print Puzzles Filled with Real Military Lingo for Veterans and Service Members",
+      "launch_label": "Coming soon — week of January 4, 2027",
+      "series": "Military Word Search",
+      "description": "Includes fresh, large-print puzzle grids built from the same themes as our pocket-sized Field Edition books. The Field Edition books are 4 x 6 inch."
+    },
+    {
+      "id": "parker-ashridge-emt-paramedic-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "EMT & Paramedic Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Ambulance Terms, Radio Lingo, and Crew Life",
+      "launch_label": "Coming soon — week of January 11, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-nurse-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Nurse Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Nursing Terms, Shift Life, and Break Room Fun",
+      "launch_label": "Coming soon — week of January 11, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-police-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Police Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Patrol Terms, Radio Lingo, and Squad Room Fun",
+      "launch_label": "Coming soon — week of January 18, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-firefighter-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Firefighter Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Firehouse Terms, Gear, and Crew Life",
+      "launch_label": "Coming soon — week of January 18, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-er-doctor-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "ER Doctor Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Emergency Medicine Terms, Procedures, and Night Shift Fun",
+      "launch_label": "Coming soon — week of January 25, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-cna-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "CNA Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles for Certified Nursing Assistants: Long-Term Care and State Exam Terms",
+      "launch_label": "Coming soon — week of January 25, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-911-dispatcher-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "911 Dispatcher Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Radio Lingo, Call-Taking Terms, and Console Life",
+      "launch_label": "Coming soon — week of February 1, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-sheriff-deputy-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Sheriff & Deputy Word Search: Break Room Edition",
+      "subtitle": "55 Themed Puzzles with Civil Process, Court and Jail Terms, and County Patrol Life",
+      "launch_label": "Coming soon — week of February 1, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-search-rescue-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Search & Rescue Word Search: Break Room Edition",
+      "subtitle": null,
+      "launch_label": "Coming soon — week of February 8, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    },
+    {
+      "id": "parker-ashridge-wildland-firefighter-word-search-break-room-edition",
+      "brand_slug": "parker-ashridge",
+      "title": "Wildland Firefighter Word Search: Break Room Edition",
+      "subtitle": null,
+      "launch_label": "Coming soon — week of February 8, 2027",
+      "series": "First Responders Word Search: Break Room Edition"
+    }
+  ],
+  "sets": [
+    {
+      "sku": "JT-SETWN",
+      "display_name": "Winter 2-Book Set",
+      "name": "Jamie Tickle 2-Book Winter Activity Set This or That and Word Search Ages 5-7",
+      "show_on": [
+        "jamie-tickle",
+        "pippa-bramble"
+      ],
+      "book_ids": [
+        "jamie-tickle-this-or-that-itty-bitty-teeny-tiny-winter-choice-adventure",
+        "pippa-bramble-itty-bitty-teeny-tiny-word-search-winter-adventure"
+      ],
+      "covers": [
+        "assets/covers/B0HQBGX7S2.jpg",
+        "assets/covers/B0HPZTMFGQ.jpg"
+      ],
+      "primary_retailer": "TikTok Shop"
+    },
+    {
+      "sku": "JT-SETRT",
+      "display_name": "Road Trip 2-Book Set",
+      "name": "Jamie Tickle 2-Book Road Trip Activity Set This or That and Word Search Ages 5-7",
+      "show_on": [
+        "jamie-tickle",
+        "pippa-bramble"
+      ],
+      "book_ids": [
+        "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-road-trip-adventure",
+        "pippa-bramble-itty-bitty-teeny-tiny-word-search-road-trip-adventure"
+      ],
+      "covers": [
+        "assets/covers/B0HLN3NW2S.jpg",
+        "assets/covers/B0HP9BQ6PB.jpg"
+      ],
+      "primary_retailer": "TikTok Shop"
+    },
+    {
+      "sku": "JT-SETCO",
+      "display_name": "Cruise 2-Book Set",
+      "name": "Jamie Tickle & Pippa Bramble 2-Book Set Cruise Ship Choice Adventure and Ocean Animals Word Search Ages 5-7",
+      "show_on": [
+        "jamie-tickle",
+        "pippa-bramble"
+      ],
+      "book_ids": [
+        "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-cruise-ship-choice-adventure",
+        "pippa-bramble-itty-bitty-teeny-tiny-word-search-ocean-animals-adventure"
+      ],
+      "covers": [
+        "assets/covers/B0HMXFYLD4.jpg",
+        "assets/covers/B0HNPXQ8PN.jpg"
+      ],
+      "primary_retailer": "TikTok Shop"
+    }
+  ],
+  "butters": {
+    "title": "The Missing Butter",
+    "author": "Shannan Ellis",
+    "url": "https://shanoelpress.github.io/Butters_Mystery_Adventures/"
+  }
+}

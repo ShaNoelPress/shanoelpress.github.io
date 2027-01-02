@@ -1,0 +1,294 @@
+{
+  "genres": [
+    {
+      "slug": "word-searches",
+      "name": "Word Searches",
+      "intro": "Word search books from ShaNoelPress, including puzzle books, Pippa Bramble titles, and Parker Ashridge military and Break Room books.",
+      "groups": [
+        {
+          "heading": "Military Word Search",
+          "book_ids": [
+            "legacy-marine-corps-word-search",
+            "legacy-air-force-word-search",
+            "legacy-navy-edition-word-search",
+            "legacy-army-strong-word-search"
+          ],
+          "coming_soon_ids": [
+            "parker-ashridge-military-word-search-all-six-branches"
+          ]
+        },
+        {
+          "heading": "Movie Word Search",
+          "book_ids": [
+            "legacy-guess-the-movie-word-search",
+            "legacy-guess-the-animated-movie-word-search",
+            "legacy-guess-the-horror-movie-word-search",
+            "legacy-guess-the-70s-movie-word-search",
+            "legacy-guess-the-80s-movie-word-search",
+            "legacy-guess-the-90s-movie-word-search",
+            "legacy-guess-the-musical-movie-word-search",
+            "legacy-guess-the-christmas-movie-word-search",
+            "legacy-ultimate-movie-word-search",
+            "legacy-itty-bitty-teeny-tiny-horror-movie-word-search"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Itty Bitty Teeny Tiny Word Search",
+          "book_ids": [
+            "legacy-itty-bitty-teeny-tiny-bug-word-search",
+            "legacy-itty-bitty-teeny-tiny-reptile-word-search",
+            "legacy-itty-bitty-teeny-tiny-superhero-word-search",
+            "pippa-bramble-itty-bitty-teeny-tiny-word-search-ocean-animals-adventure",
+            "pippa-bramble-itty-bitty-teeny-tiny-word-search-road-trip-adventure",
+            "pippa-bramble-itty-bitty-teeny-tiny-word-search-winter-adventure"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Guess the Word Search",
+          "book_ids": [
+            "legacy-guess-the-superhero-word-search",
+            "legacy-guess-the-actor-word-search",
+            "legacy-guess-the-80s-music-artist-word-search",
+            "legacy-guess-the-sport-word-search",
+            "legacy-guess-the-50-us-states-word-search"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Nature Word Search",
+          "book_ids": [
+            "legacy-reptile-word-search-adventure",
+            "legacy-astronomy-word-search"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Music Word Search",
+          "book_ids": [
+            "legacy-music-terms-word-search"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Bible Word Search",
+          "book_ids": [
+            "legacy-divine-discoveries-bible-word-search"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "General Word Search",
+          "book_ids": [
+            "legacy-little-word-search-book-of-big-words",
+            "legacy-ultimate-grab-and-go-word-search"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Mindfulness Word Search",
+          "book_ids": [
+            "legacy-calm-words-and-colors"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Military Word Search: Field Edition",
+          "book_ids": [
+            "parker-ashridge-marine-word-search-field-edition",
+            "parker-ashridge-navy-word-search-field-edition",
+            "parker-ashridge-air-force-word-search-field-edition",
+            "parker-ashridge-army-word-search-field-edition",
+            "parker-ashridge-coast-guard-word-search-field-edition"
+          ],
+          "coming_soon_ids": [
+            "parker-ashridge-space-force-word-search-field-edition"
+          ]
+        },
+        {
+          "heading": "Break Room Word Search",
+          "book_ids": [],
+          "coming_soon_ids": [
+            "parker-ashridge-emt-paramedic-word-search-break-room-edition",
+            "parker-ashridge-nurse-word-search-break-room-edition",
+            "parker-ashridge-police-word-search-break-room-edition",
+            "parker-ashridge-firefighter-word-search-break-room-edition",
+            "parker-ashridge-er-doctor-word-search-break-room-edition",
+            "parker-ashridge-cna-word-search-break-room-edition",
+            "parker-ashridge-911-dispatcher-word-search-break-room-edition",
+            "parker-ashridge-sheriff-deputy-word-search-break-room-edition",
+            "parker-ashridge-search-rescue-word-search-break-room-edition",
+            "parker-ashridge-wildland-firefighter-word-search-break-room-edition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "coloring-books",
+      "name": "Coloring Books",
+      "intro": "Coloring books, including reverse coloring books and Calm Words & Colors.",
+      "groups": [
+        {
+          "heading": "Country Cottage Reverse Coloring",
+          "book_ids": [
+            "legacy-country-cottage-reverse-coloring",
+            "legacy-itty-bitty-teeny-tiny-country-cottage-reverse-coloring"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Abstract Reverse Coloring",
+          "book_ids": [
+            "legacy-abstract-art-reverse-coloring",
+            "legacy-abstract-geometric-reverse-coloring"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Fantasy Reverse Coloring",
+          "book_ids": [
+            "legacy-winglight-fairy-whimsy-reverse-coloring",
+            "legacy-dragon-light-whimsy-reverse-coloring"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Nature Reverse Coloring",
+          "book_ids": [
+            "legacy-wander-and-draw-reverse-coloring",
+            "legacy-pocket-garden-reverse-coloring",
+            "legacy-oceans-and-waters-reverse-coloring",
+            "legacy-floral-whimsey-reverse-coloring",
+            "legacy-wander-and-wing-birds-reverse-coloring"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Pattern Reverse Coloring",
+          "book_ids": [
+            "legacy-mandala-inspired-reverse-coloring",
+            "legacy-impressionist-steampunk-reverse-coloring",
+            "legacy-reverse-your-stress"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Mindful Word Search and Coloring",
+          "book_ids": [
+            "legacy-calm-words-and-colors"
+          ],
+          "coming_soon_ids": []
+        }
+      ]
+    },
+    {
+      "slug": "childrens-books",
+      "name": "Children's Books",
+      "intro": "Books for young readers, including Jamie Tickle This or That books, Pippa Bramble word searches, and The Missing Butter.",
+      "groups": [
+        {
+          "heading": "This or That Hilarious Decision Dilemmas",
+          "book_ids": [
+            "jamie-tickle-this-or-that-hilarious-animal-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-back-to-school-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-christmas-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-gross-out-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-halloween-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-road-trip-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-sports-decision-dilemmas",
+            "jamie-tickle-this-or-that-hilarious-summer-vacation-decision-dilemmas"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "This or That Itty Bitty Teeny Tiny Choice Adventures",
+          "book_ids": [
+            "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-christmas-choice-adventure",
+            "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-cruise-ship-choice-adventure",
+            "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-halloween-choice-adventure",
+            "jamie-tickle-this-or-that-an-itty-bitty-teeny-tiny-road-trip-adventure",
+            "jamie-tickle-this-or-that-itty-bitty-teeny-tiny-winter-choice-adventure"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "This or That Itty Bitty Teeny Tiny Decision Dilemmas",
+          "book_ids": [
+            "jamie-tickle-this-or-that-itty-bitty-teeny-tiny-christmas-decision-dilemmas"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "This or That Silly Choice Adventures",
+          "book_ids": [
+            "jamie-tickle-this-or-that-a-silly-choice-adventure",
+            "jamie-tickle-this-or-that-a-silly-choice-animal-adventure",
+            "jamie-tickle-this-or-that-a-silly-choice-christmas-adventure",
+            "jamie-tickle-this-or-that-a-silly-choice-gross-out-adventure",
+            "jamie-tickle-this-or-that-a-silly-halloween-choice-adventure",
+            "jamie-tickle-this-or-that-a-silly-road-trip-choice-adventure",
+            "jamie-tickle-this-or-that-a-silly-back-to-school-choice-adventure",
+            "jamie-tickle-this-or-that-a-silly-sports-choice-adventure",
+            "jamie-tickle-this-or-that-a-silly-summer-choice-adventure"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Itty Bitty Teeny Tiny Word Search",
+          "book_ids": [
+            "pippa-bramble-itty-bitty-teeny-tiny-word-search-ocean-animals-adventure",
+            "pippa-bramble-itty-bitty-teeny-tiny-word-search-road-trip-adventure",
+            "pippa-bramble-itty-bitty-teeny-tiny-word-search-winter-adventure"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Butter's Mystery Adventures",
+          "book_ids": [
+            "shannan-ellis-the-missing-butter"
+          ],
+          "coming_soon_ids": []
+        }
+      ]
+    },
+    {
+      "slug": "large-print",
+      "name": "Large Print",
+      "intro": "Large print books, including Calm Words & Colors and Military Word Search: All Six Branches.",
+      "groups": [
+        {
+          "heading": "Large Print Word Search",
+          "book_ids": [
+            "legacy-calm-words-and-colors"
+          ],
+          "coming_soon_ids": [
+            "parker-ashridge-military-word-search-all-six-branches"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mindfulness-personal-growth",
+      "name": "Mindfulness & Personal Growth",
+      "intro": "Books for focus, calm, and personal growth.",
+      "groups": [
+        {
+          "heading": "Personal Growth",
+          "book_ids": [
+            "tarin-vale-the-anywhere-worker"
+          ],
+          "coming_soon_ids": []
+        },
+        {
+          "heading": "Mindfulness Word Search",
+          "book_ids": [
+            "legacy-calm-words-and-colors"
+          ],
+          "coming_soon_ids": []
+        }
+      ]
+    }
+  ]
+}
